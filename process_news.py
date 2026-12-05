@@ -44,34 +44,74 @@ SECTOR_KEYWORDS = {
         "bank", "banking",
         "hdfc", "icici",
         "sbi", "kotak",
-        "indusind", "axis"
+        "indusind", "axis",
+        "rbi", "repo rate"
+    ],
+
+    "NBFC": [
+        "bajaj finance",
+        "shriram finance",
+        "cholamandalam",
+        "nbfc",
+        "finance company"
+    ],
+
+    "Insurance": [
+        "insurance",
+        "lic",
+        "sbi life",
+        "hdfc life",
+        "icici prudential"
     ],
 
     "Defence": [
-        "defence", "defense",
-        "hal", "bel",
+        "defence",
+        "defense",
+        "hal",
+        "bel",
         "bharat electronics",
         "bharat dynamics",
         "data patterns"
     ],
 
-    "Power": [
-        "power", "electricity",
-        "ntpc", "powergrid",
-        "adani power", "torrent power"
-    ],
-
     "Railways": [
-        "railway", "railways",
-        "rvnl", "irctc",
-        "railtel", "titagarh",
-        "texmaco"
+        "railway",
+        "railways",
+        "rvnl",
+        "railtel",
+        "irctc",
+        "titagarh",
+        "texmaco",
+        "irfc"
     ],
 
-    "Auto": [
-        "auto", "automobile",
-        "motors", "vehicle",
-        "ev"
+    "Power": [
+        "power",
+        "electricity",
+        "ntpc",
+        "powergrid",
+        "adani power",
+        "torrent power"
+    ],
+
+    "Renewables": [
+        "renewable",
+        "solar",
+        "wind",
+        "green energy",
+        "ireda",
+        "ntpc green"
+    ],
+
+    "Infrastructure": [
+        "infrastructure",
+        "construction",
+        "road",
+        "highway",
+        "ncc",
+        "adani port",
+        "adani ports",
+        "port"
     ],
 
     "Telecom": [
@@ -79,7 +119,20 @@ SECTOR_KEYWORDS = {
         "airtel",
         "jio",
         "vodafone",
-        "5g"
+        "5g",
+        "indus towers"
+    ],
+
+    "Auto": [
+        "auto",
+        "automobile",
+        "vehicle",
+        "motors",
+        "ev",
+        "electric vehicle",
+        "tvs motor",
+        "maruti",
+        "tata motors"
     ],
 
     "Pharma": [
@@ -87,7 +140,9 @@ SECTOR_KEYWORDS = {
         "healthcare",
         "hospital",
         "zydus",
-        "dr reddy"
+        "dr reddy",
+        "sun pharma",
+        "apollo"
     ],
 
     "Metal": [
@@ -105,6 +160,21 @@ SECTOR_KEYWORDS = {
         "ongc",
         "bpcl",
         "ioc"
+    ],
+
+    "IT": [
+        "infosys",
+        "tcs",
+        "wipro",
+        "hcltech",
+        "tech mahindra",
+        "software",
+        "technology"
+    ],
+
+    "PSU": [
+        "psu",
+        "government company"
     ]
 }
 
