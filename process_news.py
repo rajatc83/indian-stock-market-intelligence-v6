@@ -57,24 +57,20 @@ SECTOR_KEYWORDS = {
 
     "Power": [
         "power", "electricity",
-        "ntpc",
-        "powergrid",
-        "adani power",
-        "torrent power"
+        "ntpc", "powergrid",
+        "adani power", "torrent power"
     ],
 
     "Railways": [
         "railway", "railways",
         "rvnl", "irctc",
-        "railtel",
-        "titagarh",
+        "railtel", "titagarh",
         "texmaco"
     ],
 
     "Auto": [
         "auto", "automobile",
-        "motors",
-        "vehicle",
+        "motors", "vehicle",
         "ev"
     ],
 
@@ -83,8 +79,7 @@ SECTOR_KEYWORDS = {
         "airtel",
         "jio",
         "vodafone",
-        "5g",
-        "indus towers"
+        "5g"
     ],
 
     "Pharma": [
@@ -263,6 +258,7 @@ top_bullish = [
         key=lambda x: x[1],
         reverse=True
     )
+    if k != "General"
 ][:5]
 
 top_risk = [
@@ -275,9 +271,48 @@ top_risk = [
         key=lambda x: x[1],
         reverse=True
     )
+    if k != "General"
 ][:5]
 
-top_emerging = top_bullish.copy()
+sector_health = {}
+
+all_sectors = set(
+    list(history["bullish"].keys()) +
+    list(history["risk"].keys())
+)
+
+for sector in all_sectors:
+
+    if sector == "General":
+        continue
+
+    bullish_score = history["bullish"].get(
+        sector,
+        0
+    )
+
+    risk_score = history["risk"].get(
+        sector,
+        0
+    )
+
+    sector_health[sector] = (
+        bullish_score - risk_score
+    )
+
+top_health = sorted(
+    [
+        {
+            "sector": k,
+            "score": v
+        }
+        for k, v in sector_health.items()
+    ],
+    key=lambda x: x["score"],
+    reverse=True
+)[:5]
+
+top_emerging = top_health.copy()
 
 market_data = {
 
@@ -285,24 +320,24 @@ market_data = {
 
     "bullishSector":
         top_bullish[0]["sector"]
-        if top_bullish
-        else "None",
+        if top_bullish else "None",
 
     "riskSector":
         top_risk[0]["sector"]
-        if top_risk
-        else "None",
+        if top_risk else "None",
 
     "emergingTheme":
         top_emerging[0]["sector"]
-        if top_emerging
-        else "None",
+        if top_emerging else "None",
 
     "topBullishSectors":
         top_bullish,
 
     "topRiskSectors":
         top_risk,
+
+    "topSectorHealth":
+        top_health,
 
     "topEmergingThemes":
         top_emerging,
@@ -336,4 +371,4 @@ with open(
         indent=2
     )
 
-print("Version 6.1 Intelligence Engine Completed")
+print("Version 6.2 Intelligence Engine Completed")
