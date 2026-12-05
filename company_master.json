@@ -1,24 +1,37 @@
 {
   "Banking": [
     "HDFC Bank",
+    "HDFC",
     "ICICI Bank",
+    "ICICI",
     "SBI",
+    "State Bank",
     "Kotak Bank",
+    "Kotak",
     "Axis Bank",
-    "IndusInd Bank"
+    "Axis",
+    "IndusInd Bank",
+    "IndusInd",
+    "Bank of Baroda",
+    "PNB",
+    "Canara Bank",
+    "Union Bank"
   ],
 
   "NBFC": [
     "Bajaj Finance",
     "Shriram Finance",
-    "Cholamandalam"
+    "Cholamandalam",
+    "Muthoot Finance",
+    "L&T Finance"
   ],
 
   "Insurance": [
     "LIC",
     "SBI Life",
     "HDFC Life",
-    "ICICI Prudential"
+    "ICICI Prudential",
+    "Star Health"
   ],
 
   "Railways": [
@@ -27,37 +40,49 @@
     "RailTel",
     "IRCTC",
     "Titagarh",
-    "Texmaco"
+    "Texmaco",
+    "Jupiter Wagons"
   ],
 
   "Defence": [
     "BEL",
+    "Bharat Electronics",
     "HAL",
+    "Hindustan Aeronautics",
+    "BDL",
     "Bharat Dynamics",
-    "Data Patterns"
+    "Data Patterns",
+    "Paras Defence"
   ],
 
   "Power": [
     "NTPC",
     "Power Grid",
     "Adani Power",
-    "Torrent Power"
+    "Torrent Power",
+    "Tata Power"
   ],
 
   "Renewables": [
     "IREDA",
     "NTPC Green",
-    "Adani Green"
+    "Adani Green",
+    "Waaree",
+    "Suzlon"
   ],
 
   "Infrastructure": [
-    "Adani Ports",
+    "L&T",
     "NCC",
-    "L&T"
+    "Adani Ports",
+    "Adani Port",
+    "GMR",
+    "IRB Infra"
   ],
 
   "Telecom": [
     "Bharti Airtel",
+    "Airtel",
     "Vodafone Idea",
     "Indus Towers"
   ],
@@ -66,27 +91,38 @@
     "Tata Motors",
     "TVS Motor",
     "Maruti",
-    "Mahindra"
+    "M&M",
+    "Mahindra",
+    "Bajaj Auto",
+    "Eicher Motors",
+    "Ashok Leyland"
   ],
 
   "Pharma": [
     "Sun Pharma",
     "Dr Reddy",
+    "Zydus",
     "Apollo Hospitals",
-    "Zydus"
+    "Cipla",
+    "Lupin",
+    "Aurobindo"
   ],
 
   "Metal": [
     "Tata Steel",
     "JSW Steel",
     "Hindalco",
-    "Vedanta"
+    "Vedanta",
+    "SAIL",
+    "Jindal Steel"
   ],
 
   "Oil & Gas": [
     "ONGC",
     "BPCL",
-    "IOC"
+    "IOC",
+    "GAIL",
+    "Oil India"
   ],
 
   "IT": [
@@ -94,6 +130,17 @@
     "TCS",
     "Wipro",
     "HCL Tech",
-    "Tech Mahindra"
+    "Tech Mahindra",
+    "Persistent",
+    "LTIMindtree",
+    "Mphasis"
+  ],
+
+  "PSU": [
+    "Coal India",
+    "BHEL",
+    "NHPC",
+    "NLC India",
+    "Container Corporation"
   ]
 }
