@@ -391,11 +391,12 @@ for article in articles:
             )
 
         opportunities.append({
-            "headline": title,
-            "sector": sector,
-            "stock": stock,
-            "score": positive_score
-        })
+    "headline": title,
+    "sector": sector,
+    "stock": stock,
+    "score": positive_score,
+    "url": article.get("url", "")
+})
 
     if negative_score > 0:
 
@@ -412,11 +413,12 @@ for article in articles:
             )
 
         risks.append({
-            "headline": title,
-            "sector": sector,
-            "stock": stock,
-            "score": negative_score
-        })
+    "headline": title,
+    "sector": sector,
+    "stock": stock,
+    "score": negative_score,
+    "url": article.get("url", "")
+})
 
     processed_news.append({
     "headline": title,
