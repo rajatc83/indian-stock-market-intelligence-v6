@@ -1,34 +1,34 @@
 {
-  "lastUpdated": "2026-12-05 12:22 UTC",
+  "lastUpdated": "2026-12-05 12:45 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Railways",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 142
+      "score": 175
     },
     {
       "sector": "Railways",
-      "score": 88
+      "score": 96
     },
     {
       "sector": "Telecom",
-      "score": 77
+      "score": 84
     },
     {
       "sector": "Auto",
-      "score": 14
+      "score": 21
     },
     {
       "sector": "Infrastructure",
-      "score": 14
+      "score": 21
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 148
+      "score": 170
     },
     {
       "sector": "Defence",
@@ -38,45 +38,45 @@
   "topSectorHealth": [
     {
       "sector": "Railways",
-      "score": 88
+      "score": 96
     },
     {
       "sector": "Telecom",
-      "score": 77
-    },
-    {
-      "sector": "Infrastructure",
-      "score": 14
-    },
-    {
-      "sector": "IT",
-      "score": 14
+      "score": 84
     },
     {
       "sector": "Auto",
-      "score": 14
+      "score": 21
+    },
+    {
+      "sector": "IT",
+      "score": 21
+    },
+    {
+      "sector": "Infrastructure",
+      "score": 21
     }
   ],
   "topEmergingThemes": [
     {
       "sector": "Railways",
-      "score": 88
+      "score": 96
     },
     {
       "sector": "Telecom",
-      "score": 77
-    },
-    {
-      "sector": "Infrastructure",
-      "score": 14
-    },
-    {
-      "sector": "IT",
-      "score": 14
+      "score": 84
     },
     {
       "sector": "Auto",
-      "score": 14
+      "score": 21
+    },
+    {
+      "sector": "IT",
+      "score": 21
+    },
+    {
+      "sector": "Infrastructure",
+      "score": 21
     }
   ],
   "opportunities": [
@@ -154,6 +154,21 @@
     }
   ],
   "news": [
+    {
+      "headline": "SpiceJet loses UK ruling on leased jets as cash-strapped airline's troubles mount",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Rate hike may dampen sales in mid-income, affordable housing segment",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "AIFs need new exit routes as $26-52 billion secondary supply builds",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
       "sector": "Banking",
@@ -388,21 +403,6 @@
       "headline": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
       "sector": "General",
       "source": "Livemint"
-    },
-    {
-      "headline": "InCred Holdings to launch \u20b91,494-crore IPO on December 9",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
-      "sector": "Banking",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Is India ready to pay for the AI revolution?",
-      "sector": "Auto",
-      "source": "BusinessLine"
     }
   ]
 }
