@@ -1,26 +1,34 @@
 {
-  "lastUpdated": "2026-12-05 11:48 UTC",
+  "lastUpdated": "2026-12-05 12:04 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Railways",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 76
+      "score": 109
     },
     {
       "sector": "Railways",
-      "score": 72
+      "score": 80
     },
     {
       "sector": "Telecom",
-      "score": 63
+      "score": 70
+    },
+    {
+      "sector": "Auto",
+      "score": 7
+    },
+    {
+      "sector": "Infrastructure",
+      "score": 7
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 104
+      "score": 126
     },
     {
       "sector": "Defence",
@@ -30,37 +38,45 @@
   "topSectorHealth": [
     {
       "sector": "Railways",
-      "score": 72
+      "score": 80
     },
     {
       "sector": "Telecom",
-      "score": 63
+      "score": 70
     },
     {
-      "sector": "Banking",
-      "score": -28
+      "sector": "IT",
+      "score": 7
     },
     {
-      "sector": "Defence",
-      "score": -40
+      "sector": "Infrastructure",
+      "score": 7
+    },
+    {
+      "sector": "Auto",
+      "score": 7
     }
   ],
   "topEmergingThemes": [
     {
       "sector": "Railways",
-      "score": 72
+      "score": 80
     },
     {
       "sector": "Telecom",
-      "score": 63
+      "score": 70
     },
     {
-      "sector": "Banking",
-      "score": -28
+      "sector": "IT",
+      "score": 7
     },
     {
-      "sector": "Defence",
-      "score": -40
+      "sector": "Infrastructure",
+      "score": 7
+    },
+    {
+      "sector": "Auto",
+      "score": 7
     }
   ],
   "opportunities": [
@@ -86,22 +102,22 @@
     },
     {
       "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
-      "sector": "General",
+      "sector": "Auto",
       "score": 7
     },
     {
       "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
-      "sector": "General",
+      "sector": "Infrastructure",
       "score": 7
     },
     {
       "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
-      "sector": "General",
+      "sector": "Banking",
       "score": 7
     },
     {
       "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
-      "sector": "General",
+      "sector": "Banking",
       "score": 7
     },
     {
@@ -118,7 +134,7 @@
   "risks": [
     {
       "headline": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-      "sector": "General",
+      "sector": "Banking",
       "score": 10
     },
     {
@@ -127,20 +143,45 @@
       "score": 6
     },
     {
+      "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
+      "sector": "Banking",
+      "score": 3
+    },
+    {
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-      "sector": "General",
+      "sector": "Banking",
       "score": 3
     }
   ],
   "news": [
     {
-      "headline": "Bengal realtors say RBI rate hike may hit housing affordability; upbeat about long-term prospects",
+      "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
+      "sector": "Banking",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Patanjali Foods vanaspati sample found unsafe in Kolkata; FSSAI bans sale of one batch",
       "sector": "General",
       "source": "BusinessLine"
     },
     {
-      "headline": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
+      "headline": "Encube Ethicals IPO: Should investors consider?",
       "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "It\u2019s Electric!",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Bengal realtors say RBI rate hike may hit housing affordability; upbeat about long-term prospects",
+      "sector": "Banking",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -150,7 +191,7 @@
     },
     {
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-      "sector": "General",
+      "sector": "Banking",
       "source": "BusinessLine"
     },
     {
@@ -180,12 +221,12 @@
     },
     {
       "headline": "ADB approves $525 mn loans for rural roads, higher education projects in Karnataka",
-      "sector": "General",
+      "sector": "Infrastructure",
       "source": "BusinessLine"
     },
     {
       "headline": "Gold loans: RBI urges lenders to take \u2018empathetic view\u2019 of borrowers, says auction should only be used as \u2018last resort\u2019",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -195,12 +236,12 @@
     },
     {
       "headline": "RBI defends mandatory listing for large NBFCs amid Tata Sons debate",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
       "headline": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
-      "sector": "General",
+      "sector": "Banking",
       "source": "BusinessLine"
     },
     {
@@ -215,7 +256,7 @@
     },
     {
       "headline": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -230,17 +271,17 @@
     },
     {
       "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "NHEV to set up 271 charging stations across 5,500 km of national highways",
       "sector": "Auto",
       "source": "BusinessLine"
     },
     {
+      "headline": "NHEV to set up 271 charging stations across 5,500 km of national highways",
+      "sector": "Infrastructure",
+      "source": "BusinessLine"
+    },
+    {
       "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
-      "sector": "General",
+      "sector": "Infrastructure",
       "source": "BusinessLine"
     },
     {
@@ -255,12 +296,12 @@
     },
     {
       "headline": "RBI delivers a decisive 50 bps hike, anchoring markets with growth optimism",
-      "sector": "General",
+      "sector": "Banking",
       "source": "BusinessLine"
     },
     {
       "headline": "RBI MPC meeting decision on bonds, fintech companies: What Governor Sanjay Malhotra said in rate hike speech",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -275,12 +316,12 @@
     },
     {
       "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
-      "sector": "General",
+      "sector": "Banking",
       "source": "BusinessLine"
     },
     {
       "headline": "RBI plans to widen account aggregator framework",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -290,12 +331,12 @@
     },
     {
       "headline": "RBI hikes repo rate by 50 bps: What it means for loan borrowers and stock markets",
-      "sector": "General",
+      "sector": "Banking",
       "source": "BusinessLine"
     },
     {
       "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -305,7 +346,7 @@
     },
     {
       "headline": "RBI MPC 50 bps rate hike impact on home loan EMIs: \u20b930 lakhs vs \u20b950 lakhs vs \u20b91 cr; calculation for borrowers here",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -315,7 +356,7 @@
     },
     {
       "headline": "RBI MPC 50 bps rate hike impact on FD interest amount: New vs renewed vs existing fixed deposits compared",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Livemint"
     },
     {
@@ -330,7 +371,7 @@
     },
     {
       "headline": "RBI MPC Meeting Live Updates: RBI goes for jumbo 50 bps rate hike, raises repo rate to 6% in aggressive inflation fight",
-      "sector": "General",
+      "sector": "Banking",
       "source": "Moneycontrol"
     },
     {
@@ -362,26 +403,6 @@
       "headline": "Is India ready to pay for the AI revolution?",
       "sector": "Auto",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Anthropic\u2019s blockbuster IPO delivers tax jackpot: $1 billion for California, $60 million for New York City",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Gold, silver prices today, 4 December: Check retail rates of 24K, 22K, 18K gold, 999 silver\u2014Chennai, Mumbai, Bangalore",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Mutual fund returns tracker: 10 equity funds that topped in November 2026; how they grew your money over 1, 3, 5 years",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
-      "sector": "General",
-      "source": "Livemint"
     }
   ]
 }
