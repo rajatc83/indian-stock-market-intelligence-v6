@@ -419,17 +419,14 @@ for article in articles:
         })
 
     processed_news.append({
-        "headline": title,
-        "sector": sector,
-        "stock": stock,
-        "source": article.get(
-            "source",
-            {}
-        ).get(
-            "name",
-            "Unknown"
-        )
-    })
+    "headline": title,
+    "sector": sector,
+    "stock": stock,
+    "source": article.get(
+        "source", {}
+    ).get("name", "Unknown"),
+    "url": article.get("url", "")
+})
 
 history["lastUpdated"] = datetime.utcnow().strftime(
     "%Y-%m-%d %H:%M UTC"
