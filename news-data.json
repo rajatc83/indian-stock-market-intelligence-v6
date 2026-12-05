@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05 12:45 UTC",
+  "lastUpdated": "2026-12-05 14:37 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Railways",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 175
+      "score": 208
     },
     {
       "sector": "Railways",
@@ -18,17 +18,17 @@
     },
     {
       "sector": "Auto",
-      "score": 21
+      "score": 28
     },
     {
       "sector": "Infrastructure",
-      "score": 21
+      "score": 28
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 170
+      "score": 182
     },
     {
       "sector": "Defence",
@@ -45,16 +45,16 @@
       "score": 84
     },
     {
-      "sector": "Auto",
-      "score": 21
+      "sector": "IT",
+      "score": 28
     },
     {
-      "sector": "IT",
-      "score": 21
+      "sector": "Auto",
+      "score": 28
     },
     {
       "sector": "Infrastructure",
-      "score": 21
+      "score": 28
     }
   ],
   "topEmergingThemes": [
@@ -67,16 +67,16 @@
       "score": 84
     },
     {
-      "sector": "Auto",
-      "score": 21
+      "sector": "IT",
+      "score": 28
     },
     {
-      "sector": "IT",
-      "score": 21
+      "sector": "Auto",
+      "score": 28
     },
     {
       "sector": "Infrastructure",
-      "score": 21
+      "score": 28
     }
   ],
   "opportunities": [
@@ -84,21 +84,6 @@
       "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
       "sector": "General",
       "score": 10
-    },
-    {
-      "headline": "Court orders AIA Engineering to recall products in Tega trade-secret dispute",
-      "sector": "General",
-      "score": 10
-    },
-    {
-      "headline": "India\u2019s economy: Strong growth, rising inflation",
-      "sector": "General",
-      "score": 9
-    },
-    {
-      "headline": "Railway Ministry spends 3/4th of capex BE in April-Oct",
-      "sector": "Railways",
-      "score": 8
     },
     {
       "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
@@ -129,14 +114,24 @@
       "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
       "sector": "General",
       "score": 7
+    },
+    {
+      "headline": "Jaishankar meets Temasek chairman and Anthropic official to discuss investment and technology cooperation",
+      "sector": "IT",
+      "score": 7
+    },
+    {
+      "headline": "RBI delivers a decisive 50 bps hike, anchoring markets with growth optimism",
+      "sector": "Banking",
+      "score": 6
+    },
+    {
+      "headline": "Quantum computers could break today\u2019s encryption: Why cybersecurity agencies are urging an urgent upgrade",
+      "sector": "General",
+      "score": 6
     }
   ],
   "risks": [
-    {
-      "headline": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-      "sector": "Banking",
-      "score": 10
-    },
     {
       "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
       "sector": "Banking",
@@ -154,6 +149,91 @@
     }
   ],
   "news": [
+    {
+      "headline": "Nykaa Pink Friday Sale draws half a million new customers in first week",
+      "sector": "Defence",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
+      "sector": "Banking",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Repo rate hike threatens \u2018double whammy\u2019 for auto industry",
+      "sector": "Banking",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "50 bps rate hike not enough? More pain ahead? How should investors position money across FDs, bonds and mutual funds?",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "FICCI President Vijay Sankar explains why \u2018trained electricians get better salaries than entry-level engineers\u2019",
+      "sector": "Auto",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Sumitomo will develop 18 million square feet in Mumbai by FY36",
+      "sector": "Auto",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Higher borrowing costs to weigh on India Inc, consumer demand",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Broker\u2019s call: Milky Mist (Sell)",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Veritas Finance IPO to open on December 9, price band set at \u20b9333\u2013351",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Mindspace REIT raises \u20b9500 cr via debentures",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Geojit launches fully digital NRI account opening facility",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "New tax residency rules expected to bring objectivity, certainty, say experts",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Banks shrug off RBI\u2019s 50 bps hike, lead market recovery",
+      "sector": "Banking",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI proposes allowing banks to issue general purpose bonds to raise capital",
+      "sector": "Banking",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Shalimar Paints gets exchange nod for Infra.Market share swap",
+      "sector": "Defence",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Sugar stocks rise up to 9%; Triveni Engineering, Shree Renuka, Bajaj Hindusthan lead",
+      "sector": "General",
+      "source": "Moneycontrol"
+    },
     {
       "headline": "SpiceJet loses UK ruling on leased jets as cash-strapped airline's troubles mount",
       "sector": "General",
@@ -317,91 +397,6 @@
     {
       "headline": "RBI MPC meeting decision on bonds, fintech companies: What Governor Sanjay Malhotra said in rate hike speech",
       "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "SpiceJet's scheduled flight operations remain uncertain",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
-      "sector": "Banking",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI plans to widen account aggregator framework",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "No FDEs on the market? Indian IT is making its own",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "RBI hikes repo rate by 50 bps: What it means for loan borrowers and stock markets",
-      "sector": "Banking",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "RBI MPC 50 bps rate hike impact on home loan EMIs: \u20b930 lakhs vs \u20b950 lakhs vs \u20b91 cr; calculation for borrowers here",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI MPC 50 bps rate hike impact on FD interest amount: New vs renewed vs existing fixed deposits compared",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Nifty Prediction Today \u2013 December 4, 2026: Nifty futures: Set to rebound",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Equity mutual funds: This popular risk-adjusted return ratio may mislead investors; here are key factors to check",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "RBI MPC Meeting Live Updates: RBI goes for jumbo 50 bps rate hike, raises repo rate to 6% in aggressive inflation fight",
-      "sector": "Banking",
-      "source": "Moneycontrol"
-    },
-    {
-      "headline": "Veritas Finance IPO to open on Dec 9; price band fixed at \u20b9333-351",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Reserve Bank of India raises key interest rate for second consecutive time",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
-      "sector": "General",
       "source": "Livemint"
     }
   ]
