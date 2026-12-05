@@ -1,1 +1,99 @@
+{
+  "Banking": [
+    "HDFC Bank",
+    "ICICI Bank",
+    "SBI",
+    "Kotak Bank",
+    "Axis Bank",
+    "IndusInd Bank"
+  ],
 
+  "NBFC": [
+    "Bajaj Finance",
+    "Shriram Finance",
+    "Cholamandalam"
+  ],
+
+  "Insurance": [
+    "LIC",
+    "SBI Life",
+    "HDFC Life",
+    "ICICI Prudential"
+  ],
+
+  "Railways": [
+    "RVNL",
+    "IRFC",
+    "RailTel",
+    "IRCTC",
+    "Titagarh",
+    "Texmaco"
+  ],
+
+  "Defence": [
+    "BEL",
+    "HAL",
+    "Bharat Dynamics",
+    "Data Patterns"
+  ],
+
+  "Power": [
+    "NTPC",
+    "Power Grid",
+    "Adani Power",
+    "Torrent Power"
+  ],
+
+  "Renewables": [
+    "IREDA",
+    "NTPC Green",
+    "Adani Green"
+  ],
+
+  "Infrastructure": [
+    "Adani Ports",
+    "NCC",
+    "L&T"
+  ],
+
+  "Telecom": [
+    "Bharti Airtel",
+    "Vodafone Idea",
+    "Indus Towers"
+  ],
+
+  "Auto": [
+    "Tata Motors",
+    "TVS Motor",
+    "Maruti",
+    "Mahindra"
+  ],
+
+  "Pharma": [
+    "Sun Pharma",
+    "Dr Reddy",
+    "Apollo Hospitals",
+    "Zydus"
+  ],
+
+  "Metal": [
+    "Tata Steel",
+    "JSW Steel",
+    "Hindalco",
+    "Vedanta"
+  ],
+
+  "Oil & Gas": [
+    "ONGC",
+    "BPCL",
+    "IOC"
+  ],
+
+  "IT": [
+    "Infosys",
+    "TCS",
+    "Wipro",
+    "HCL Tech",
+    "Tech Mahindra"
+  ]
+}
