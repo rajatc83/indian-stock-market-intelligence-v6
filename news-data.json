@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05 14:46 UTC",
+  "lastUpdated": "2026-12-05 14:54 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Railways",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 248
+      "score": 288
     },
     {
       "sector": "Railways",
@@ -18,17 +18,17 @@
     },
     {
       "sector": "Auto",
-      "score": 35
+      "score": 42
     },
     {
       "sector": "Infrastructure",
-      "score": 35
+      "score": 42
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 194
+      "score": 206
     },
     {
       "sector": "Defence",
@@ -46,15 +46,15 @@
     },
     {
       "sector": "Banking",
-      "score": 54
+      "score": 82
     },
     {
       "sector": "Auto",
-      "score": 35
+      "score": 42
     },
     {
-      "sector": "Infrastructure",
-      "score": 35
+      "sector": "IT",
+      "score": 42
     }
   ],
   "topEmergingThemes": [
@@ -68,15 +68,15 @@
     },
     {
       "sector": "Banking",
-      "score": 54
+      "score": 82
     },
     {
       "sector": "Auto",
-      "score": 35
+      "score": 42
     },
     {
-      "sector": "Infrastructure",
-      "score": 35
+      "sector": "IT",
+      "score": 42
     }
   ],
   "topBullishStocks": [
@@ -87,6 +87,12 @@
   ],
   "topRiskStocks": [],
   "opportunities": [
+    {
+      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
+      "sector": "General",
+      "stock": null,
+      "score": 13
+    },
     {
       "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
       "sector": "General",
@@ -140,12 +146,6 @@
       "sector": "IT",
       "stock": null,
       "score": 7
-    },
-    {
-      "headline": "RBI delivers a decisive 50 bps hike, anchoring markets with growth optimism",
-      "sector": "Banking",
-      "stock": null,
-      "score": 6
     }
   ],
   "risks": [
@@ -169,6 +169,24 @@
     }
   ],
   "news": [
+    {
+      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
+      "sector": "General",
+      "stock": null,
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Reserve Bank of India to allow banks to raise funds via general-purpose bonds",
+      "sector": "Banking",
+      "stock": null,
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "More market hours, more questions: Is India ready?",
+      "sector": "General",
+      "stock": null,
+      "source": "BusinessLine"
+    },
     {
       "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
       "sector": "Banking",
@@ -450,24 +468,6 @@
       "sector": "Infrastructure",
       "stock": null,
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
-      "sector": "Infrastructure",
-      "stock": null,
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Inside the Flipkart reset: Can Rohit Bhagat finally get Flipkart to deliver for Walmart?",
-      "sector": "General",
-      "stock": null,
-      "source": "Livemint"
-    },
-    {
-      "headline": "Gold loan stress surfaces: Why Fedfina, Bajaj Finance and DCB Bank are auctioning pledged jewellery",
-      "sector": "Banking",
-      "stock": null,
-      "source": "Livemint"
     }
   ]
 }
