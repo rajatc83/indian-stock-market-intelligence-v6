@@ -178,6 +178,41 @@ SECTOR_KEYWORDS = {
     ]
 }
 
+STOCK_KEYWORDS = {
+
+    "HDFC Bank": ["hdfc bank"],
+    "ICICI Bank": ["icici bank"],
+    "SBI": ["state bank of india", "sbi"],
+
+    "RVNL": ["rvnl"],
+    "IRFC": ["irfc"],
+    "RailTel": ["railtel"],
+    "IRCTC": ["irctc"],
+
+    "BEL": ["bharat electronics", "bel"],
+    "HAL": ["hindustan aeronautics", "hal"],
+
+    "NTPC": ["ntpc"],
+    "Power Grid": ["powergrid"],
+
+    "IREDA": ["ireda"],
+
+    "Tata Motors": ["tata motors"],
+    "TVS Motor": ["tvs motor"],
+
+    "Tata Steel": ["tata steel"],
+    "JSW Steel": ["jsw steel"],
+
+    "Adani Ports": ["adani ports", "adani port"],
+
+    "Infosys": ["infosys"],
+    "TCS": ["tcs"],
+    "Wipro": ["wipro"],
+
+    "Sun Pharma": ["sun pharma"],
+    "Dr Reddy": ["dr reddy"]
+}
+
 POSITIVE_SCORES = {
     "order": 10,
     "contract": 10,
@@ -237,6 +272,11 @@ def save_history(history):
 
 history = load_history()
 
+stock_history = {
+    "bullish": {},
+    "risk": {}
+}
+
 response = requests.get(URL, timeout=30)
 response.raise_for_status()
 
@@ -245,6 +285,17 @@ articles = response.json().get("articles", [])
 processed_news = []
 opportunities = []
 risks = []
+
+bullish_stocks = {}
+risk_stocks = {}
+
+stock_history = load_history()
+
+if "stock_bullish" not in stock_history:
+    stock_history["stock_bullish"] = {}
+
+if "stock_risk" not in stock_history:
+    stock_history["stock_risk"] = {}
 
 for article in articles:
 
@@ -261,6 +312,17 @@ for article in articles:
         if any(word in lower for word in words):
             sector = sec
             break
+            
+    stock = None
+
+for stock_name, keywords in STOCK_KEYWORDS.items():
+
+    if any(
+        keyword in lower
+        for keyword in keywords
+    ):
+        stock = stock_name
+        break        
 
     positive_score = sum(
         score
@@ -282,14 +344,20 @@ for article in articles:
                 history["bullish"].get(sector, 0)
                 + positive_score
             )
-
-if stock:
+        if stock:
 
     bullish_stocks[stock] = (
         bullish_stocks.get(stock, 0)
         + positive_score
     )
+            
+        if stock:
 
+    stock_history["stock_bullish"][stock] = (
+        stock_history["stock_bullish"].get(stock, 0)
+        + positive_score
+    )
+    
         opportunities.append({
             "headline": title,
             "sector": sector,
@@ -305,13 +373,19 @@ if stock:
                 + negative_score
             )
             
-            if stock:
+    if stock:
 
     risk_stocks[stock] = (
         risk_stocks.get(stock, 0)
         + negative_score
     )
             
+    if stock:
+
+    stock_history["stock_risk"][stock] = (
+        stock_history["stock_risk"].get(stock, 0)
+        + negative_score
+    )
 
         risks.append({
             "headline": title,
@@ -332,6 +406,8 @@ history["lastUpdated"] = datetime.utcnow().strftime(
 )
 
 save_history(history)
+
+save_history(stock_history)
 
 top_bullish = [
     {
@@ -452,10 +528,10 @@ market_data = {
         top_emerging,
         
     "topBullishStocks":
-        top_bullish_stocks,
+    top_bullish_stocks,
 
     "topRiskStocks":
-        top_risk_stocks,
+    top_risk_stocks,
 
     "opportunities":
         sorted(
