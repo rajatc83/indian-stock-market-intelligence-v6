@@ -336,20 +336,21 @@ for stock_name, keywords in STOCK_KEYWORDS.items():
         if word in lower
     )
 
-    if positive_score > 0:
+   if positive_score > 0:
 
-        if sector != "General":
+    if sector != "General":
 
-            history["bullish"][sector] = (
-                history["bullish"].get(sector, 0)
-                + positive_score
-            )
-        if stock:
+        history["bullish"][sector] = (
+            history["bullish"].get(sector, 0)
+            + positive_score
+        )
 
-    bullish_stocks[stock] = (
-        bullish_stocks.get(stock, 0)
-        + positive_score
-    )
+    if stock:
+
+        bullish_stocks[stock] = (
+            bullish_stocks.get(stock, 0)
+            + positive_score
+        )
             
         if stock:
 
@@ -366,19 +367,19 @@ for stock_name, keywords in STOCK_KEYWORDS.items():
 
     if negative_score > 0:
 
-        if sector != "General":
+    if sector != "General":
 
-            history["risk"][sector] = (
-                history["risk"].get(sector, 0)
-                + negative_score
-            )
-            
+        history["risk"][sector] = (
+            history["risk"].get(sector, 0)
+            + negative_score
+        )
+
     if stock:
 
-    risk_stocks[stock] = (
-        risk_stocks.get(stock, 0)
-        + negative_score
-    )
+        risk_stocks[stock] = (
+            risk_stocks.get(stock, 0)
+            + negative_score
+        )
             
     if stock:
 
