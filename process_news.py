@@ -283,6 +283,13 @@ for article in articles:
                 + positive_score
             )
 
+if stock:
+
+    bullish_stocks[stock] = (
+        bullish_stocks.get(stock, 0)
+        + positive_score
+    )
+
         opportunities.append({
             "headline": title,
             "sector": sector,
@@ -297,6 +304,14 @@ for article in articles:
                 history["risk"].get(sector, 0)
                 + negative_score
             )
+            
+            if stock:
+
+    risk_stocks[stock] = (
+        risk_stocks.get(stock, 0)
+        + negative_score
+    )
+            
 
         risks.append({
             "headline": title,
@@ -384,6 +399,30 @@ top_health = sorted(
 
 top_emerging = top_health.copy()
 
+top_bullish_stocks = [
+    {
+        "stock": k,
+        "score": v
+    }
+    for k, v in sorted(
+        bullish_stocks.items(),
+        key=lambda x: x[1],
+        reverse=True
+    )
+][:10]
+
+top_risk_stocks = [
+    {
+        "stock": k,
+        "score": v
+    }
+    for k, v in sorted(
+        risk_stocks.items(),
+        key=lambda x: x[1],
+        reverse=True
+    )
+][:10]
+
 market_data = {
 
     "lastUpdated": history["lastUpdated"],
@@ -411,6 +450,12 @@ market_data = {
 
     "topEmergingThemes":
         top_emerging,
+        
+    "topBullishStocks":
+        top_bullish_stocks,
+
+    "topRiskStocks":
+        top_risk_stocks,
 
     "opportunities":
         sorted(
