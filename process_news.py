@@ -6,16 +6,16 @@ from datetime import datetime
 API_KEY = os.environ.get("NEWSAPI_KEY")
 
 QUERY = (
+    '"stocks to watch" OR '
+    '"earnings" OR '
+    '"results" OR '
+    '"order win" OR '
+    '"contract" OR '
+    '"capex" OR '
+    '"expansion" OR '
     '"NSE" OR '
     '"BSE" OR '
-    '"Sensex" OR '
-    '"Nifty" OR '
-    '"stock market" OR '
-    '"earnings" OR '
-    '"IPO" OR '
-    '"capex" OR '
-    '"order" OR '
-    '"investment"'
+    '"stock market"'
 )
 
 DOMAINS = (
