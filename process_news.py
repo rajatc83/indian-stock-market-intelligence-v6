@@ -264,7 +264,6 @@ top_bullish = [
         reverse=True
     )
 ][:5]
-]
 
 top_risk = [
     {
@@ -277,7 +276,6 @@ top_risk = [
         reverse=True
     )
 ][:5]
-]
 
 top_emerging = top_bullish.copy()
 
