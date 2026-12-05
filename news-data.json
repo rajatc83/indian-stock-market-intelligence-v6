@@ -1,26 +1,26 @@
 {
-  "lastUpdated": "2026-12-05 11:16 UTC",
-  "bullishSector": "Railways",
+  "lastUpdated": "2026-12-05 11:22 UTC",
+  "bullishSector": "Banking",
   "riskSector": "Banking",
-  "emergingTheme": "Railways",
+  "emergingTheme": "Banking",
   "topBullishSectors": [
     {
-      "sector": "Railways",
-      "score": 48
+      "sector": "Banking",
+      "score": 56
     },
     {
-      "sector": "Banking",
-      "score": 46
+      "sector": "Railways",
+      "score": 56
     },
     {
       "sector": "Telecom",
-      "score": 42
+      "score": 49
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 86
+      "score": 92
     },
     {
       "sector": "Defence",
@@ -29,16 +29,16 @@
   ],
   "topEmergingThemes": [
     {
-      "sector": "Railways",
-      "score": 48
+      "sector": "Banking",
+      "score": 56
     },
     {
-      "sector": "Banking",
-      "score": 46
+      "sector": "Railways",
+      "score": 56
     },
     {
       "sector": "Telecom",
-      "score": 42
+      "score": 49
     }
   ],
   "opportunities": [
