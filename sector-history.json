@@ -1,17 +1,20 @@
 {
   "bullish": {
-    "Banking": 402,
+    "Banking": 440,
     "Railways": 96,
     "Telecom": 84,
-    "Auto": 63,
-    "Infrastructure": 63,
-    "IT": 49
+    "Auto": 78,
+    "Infrastructure": 70,
+    "IT": 49,
+    "Power": 8,
+    "Renewables": 8
   },
   "risk": {
-    "Banking": 242,
+    "Banking": 254,
     "Defence": 40,
-    "NBFC": 18
+    "NBFC": 27,
+    "Power": 10
   },
   "momentum": {},
-  "lastUpdated": "2026-12-05 15:41 UTC"
+  "lastUpdated": "2026-12-05 18:35 UTC"
 }

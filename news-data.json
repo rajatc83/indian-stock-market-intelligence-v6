@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05 15:41 UTC",
+  "lastUpdated": "2026-12-05 18:35 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 402
+      "score": 440
     },
     {
       "sector": "Railways",
@@ -18,17 +18,17 @@
     },
     {
       "sector": "Auto",
-      "score": 63
+      "score": 78
     },
     {
       "sector": "Infrastructure",
-      "score": 63
+      "score": 70
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 242
+      "score": 254
     },
     {
       "sector": "Defence",
@@ -36,13 +36,17 @@
     },
     {
       "sector": "NBFC",
-      "score": 18
+      "score": 27
+    },
+    {
+      "sector": "Power",
+      "score": 10
     }
   ],
   "topSectorHealth": [
     {
       "sector": "Banking",
-      "score": 160
+      "score": 186
     },
     {
       "sector": "Railways",
@@ -54,17 +58,17 @@
     },
     {
       "sector": "Auto",
-      "score": 63
+      "score": 78
     },
     {
       "sector": "Infrastructure",
-      "score": 63
+      "score": 70
     }
   ],
   "topEmergingThemes": [
     {
       "sector": "Banking",
-      "score": 160
+      "score": 186
     },
     {
       "sector": "Railways",
@@ -76,11 +80,11 @@
     },
     {
       "sector": "Auto",
-      "score": 63
+      "score": 78
     },
     {
       "sector": "Infrastructure",
-      "score": 63
+      "score": 70
     }
   ],
   "topBullishStocks": [
@@ -123,6 +127,24 @@
       "score": 10
     },
     {
+      "headline": "PRISM IPO: OYO parent company to raise up to \u20b93,350 crore, eyes December launch; check FY26 revenue, profit, key details",
+      "sector": "Auto",
+      "stock": null,
+      "score": 8
+    },
+    {
+      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
+      "sector": "Power",
+      "stock": null,
+      "score": 8
+    },
+    {
+      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 8
+    },
+    {
       "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
       "sector": "Banking",
       "stock": null,
@@ -145,27 +167,15 @@
       "sector": "Banking",
       "stock": null,
       "score": 7
-    },
-    {
-      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
-      "sector": "Banking",
-      "stock": null,
-      "score": 7
-    },
-    {
-      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
-      "sector": "Banking",
-      "stock": null,
-      "score": 7
-    },
-    {
-      "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
-      "sector": "General",
-      "stock": null,
-      "score": 7
     }
   ],
   "risks": [
+    {
+      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
+      "sector": "Power",
+      "stock": null,
+      "score": 10
+    },
     {
       "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
       "sector": "NBFC",
@@ -192,6 +202,76 @@
     }
   ],
   "news": [
+    {
+      "headline": "Sold jointly inherited property with siblings? ITAT clarifies the \u20b950 lakh reassessment threshold for co-owners",
+      "sector": "General",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/sold-jointly-inherited-property-with-siblings-itat-clarifies-the-50-lakh-reassessment-threshold-for-coowners-11796405173117.html"
+    },
+    {
+      "headline": "PRISM IPO: OYO parent company to raise up to \u20b93,350 crore, eyes December launch; check FY26 revenue, profit, key details",
+      "sector": "Auto",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/prism-ipo-oyo-parent-company-to-raise-up-to-3-350-crore-eyes-december-launch-check-fy26-revenue-profit-key-details-11796404510201.html"
+    },
+    {
+      "headline": "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/sending-money-abroad-from-india-new-rbi-rules-require-banks-to-disclose-forex-charges-documents-and-timelines-11796403246825.html"
+    },
+    {
+      "headline": "RBI\u2019s rate panel hikes repo rate by 50 bps to curb inflation",
+      "sector": "Banking",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbis-rate-panel-hikes-repo-rate-by-50-bps-to-curb-inflation/article71776886.ece"
+    },
+    {
+      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
+      "sector": "Power",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/msedcl-ipo-state-owned-power-distributor-to-raise-10-000-cr-by-feb-check-fy26-revenue-debt-and-profit-11796397950160.html"
+    },
+    {
+      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
+      "sector": "Renewables",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/people/who-is-devyani-jaipuria-rj-corp-appoints-new-director-to-lead-its-1-5-billion-solar-energy-expansion-across-africa-11796398106651.html"
+    },
+    {
+      "headline": "Microsoft offers buyouts to 60,000 staff as CEO Satya Nadella flags AI workforce shift: 'You can vote with your feet'",
+      "sector": "General",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/industry/infotech/microsoft-offers-buyouts-to-60-000-staff-as-ceo-satya-nadella-flags-ai-workforce-shift-you-can-vote-with-your-feet-11796396710428.html"
+    },
+    {
+      "headline": "Equity capital gains tax needs a better balance",
+      "sector": "General",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/equity-capital-gains-tax-needs-a-better-balance/article71778262.ece"
+    },
+    {
+      "headline": "Edelweiss Altiva SIF NFO: What the new long-short multi-asset fund offers and how it will invest your money",
+      "sector": "General",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/edelweiss-altiva-sif-nfo-what-the-new-long-short-multi-asset-fund-offers-and-how-it-will-invest-your-money-11796389536215.html"
+    },
+    {
+      "headline": "SC clears decks for Adani\u2019s Dharavi redevelopment project, dismisses UAE-based Seclink\u2019s appeal",
+      "sector": "Auto",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/sc-clears-decks-for-adanis-dharavi-redevelopment-project-dismisses-uae-based-seclinks-appeal/article71777930.ece"
+    },
     {
       "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
       "sector": "NBFC",
@@ -471,76 +551,6 @@
       "stock": "LIC",
       "source": "BusinessLine",
       "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece"
-    },
-    {
-      "headline": "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
-      "sector": "Banking",
-      "stock": "Kotak Bank",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece"
-    },
-    {
-      "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
-      "sector": "General",
-      "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/cooperative-society-refuses-to-release-10-lakh-fd-over-land-dispute-what-bengaluru-consumer-panel-ordered-11796377787200.html"
-    },
-    {
-      "headline": "Sattva Group aims \u20b9900 crore revenue from luxury housing project in Hyderabad",
-      "sector": "Auto",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/real-estate/sattva-group-aims-900-crore-revenue-from-luxury-housing-project-in-hyderabad/article71776594.ece"
-    },
-    {
-      "headline": "Walmart offers to buy back up to 14% of Flipkart employees' shares as IPO gets delayed",
-      "sector": "General",
-      "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html"
-    },
-    {
-      "headline": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
-      "sector": "General",
-      "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html"
-    },
-    {
-      "headline": "ADB approves $525 mn loans for rural roads, higher education projects in Karnataka",
-      "sector": "Infrastructure",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/adb-approves-525-mn-loans-for-rural-roads-higher-education-projects-in-karnataka/article71776412.ece"
-    },
-    {
-      "headline": "Gold loans: RBI urges lenders to take \u2018empathetic view\u2019 of borrowers, says auction should only be used as \u2018last resort\u2019",
-      "sector": "Banking",
-      "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/gold-loans-rbi-sanjay-malhotra-urges-lenders-empathetic-view-borrowers-use-auction-pledged-gold-should-only-last-resort-11796376304058.html"
-    },
-    {
-      "headline": "Omspace Rocket & Exploration signs \u20b91,634 cr MoU with Gujarat to set up space-tech giga factory",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/science/omspace-rocket-exploration-signs-1634-cr-mou-with-gujarat-to-set-up-space-tech-giga-factory/article71776492.ece"
-    },
-    {
-      "headline": "RBI defends mandatory listing for large NBFCs amid Tata Sons debate",
-      "sector": "Banking",
-      "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/industry/banking/rbi-defends-mandatory-listing-for-large-nbfcs-amid-tata-sons-debate-11796372105616.html"
-    },
-    {
-      "headline": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/tata-sons-row-rbi-lays-out-virtues-of-listing-says-will-enforce-rules-as-per-laid-out-statutes/article71776432.ece"
     }
   ]
 }
