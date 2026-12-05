@@ -1,60 +1,64 @@
 {
-  "lastUpdated": "2026-12-05 18:40 UTC",
+  "lastUpdated": "2026-12-05 18:51 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 478
+      "score": 516
+    },
+    {
+      "sector": "Auto",
+      "score": 108
     },
     {
       "sector": "Railways",
       "score": 96
     },
     {
-      "sector": "Auto",
-      "score": 93
+      "sector": "Infrastructure",
+      "score": 89
     },
     {
       "sector": "Telecom",
       "score": 84
-    },
-    {
-      "sector": "Infrastructure",
-      "score": 77
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 266
+      "score": 278
+    },
+    {
+      "sector": "NBFC",
+      "score": 45
     },
     {
       "sector": "Defence",
       "score": 40
     },
     {
-      "sector": "NBFC",
-      "score": 36
+      "sector": "Power",
+      "score": 30
     },
     {
-      "sector": "Power",
-      "score": 20
+      "sector": "Infrastructure",
+      "score": 10
     }
   ],
   "topSectorHealth": [
     {
       "sector": "Banking",
-      "score": 212
+      "score": 238
+    },
+    {
+      "sector": "Auto",
+      "score": 108
     },
     {
       "sector": "Railways",
       "score": 96
-    },
-    {
-      "sector": "Auto",
-      "score": 93
     },
     {
       "sector": "Telecom",
@@ -62,21 +66,21 @@
     },
     {
       "sector": "Infrastructure",
-      "score": 77
+      "score": 79
     }
   ],
   "topEmergingThemes": [
     {
       "sector": "Banking",
-      "score": 212
+      "score": 238
+    },
+    {
+      "sector": "Auto",
+      "score": 108
     },
     {
       "sector": "Railways",
       "score": 96
-    },
-    {
-      "sector": "Auto",
-      "score": 93
     },
     {
       "sector": "Telecom",
@@ -84,7 +88,7 @@
     },
     {
       "sector": "Infrastructure",
-      "score": 77
+      "score": 79
     }
   ],
   "topBullishStocks": [
@@ -181,6 +185,13 @@
   ],
   "risks": [
     {
+      "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 10,
+      "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html"
+    },
+    {
       "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
       "sector": "Power",
       "stock": null,
@@ -217,6 +228,13 @@
     }
   ],
   "news": [
+    {
+      "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
+      "sector": "Infrastructure",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html"
+    },
     {
       "headline": "Sold jointly inherited property with siblings? ITAT clarifies the \u20b950 lakh reassessment threshold for co-owners",
       "sector": "General",
@@ -559,13 +577,6 @@
       "stock": null,
       "source": "BusinessLine",
       "url": "https://www.thehindubusinessline.com/money-and-banking/clarus-capital-invests-75-crore-in-milestone-gears-ahead-of-ipo/article71776833.ece"
-    },
-    {
-      "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-      "sector": "Banking",
-      "stock": "LIC",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece"
     }
   ]
 }
