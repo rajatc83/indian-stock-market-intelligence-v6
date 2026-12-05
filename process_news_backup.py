@@ -178,6 +178,39 @@ SECTOR_KEYWORDS = {
     ]
 }
 
+STOCK_KEYWORDS = {
+    "HDFC Bank": ["hdfc bank"],
+    "ICICI Bank": ["icici bank"],
+    "SBI": ["state bank of india", "sbi"],
+
+    "RVNL": ["rvnl"],
+    "IRFC": ["irfc"],
+    "RailTel": ["railtel"],
+    "IRCTC": ["irctc"],
+
+    "BEL": ["bharat electronics", "bel"],
+    "HAL": ["hindustan aeronautics", "hal"],
+
+    "NTPC": ["ntpc"],
+    "Power Grid": ["powergrid"],
+    "IREDA": ["ireda"],
+
+    "Tata Motors": ["tata motors"],
+    "TVS Motor": ["tvs motor"],
+
+    "Tata Steel": ["tata steel"],
+    "JSW Steel": ["jsw steel"],
+
+    "Adani Ports": ["adani ports", "adani port"],
+
+    "Infosys": ["infosys"],
+    "TCS": ["tcs"],
+    "Wipro": ["wipro"],
+
+    "Sun Pharma": ["sun pharma"],
+    "Dr Reddy": ["dr reddy"]
+}
+
 POSITIVE_SCORES = {
     "order": 10,
     "contract": 10,
@@ -230,12 +263,25 @@ def load_history():
         }
 
 
-def save_history(history):
-    with open("sector-history.json", "w") as f:
-        json.dump(history, f, indent=2)
+def load_stock_history():
+    try:
+        with open("stock-history.json", "r") as f:
+            return json.load(f)
+    except:
+        return {
+            "bullish": {},
+            "risk": {},
+            "lastUpdated": ""
+        }
+
+
+def save_json(filename, data):
+    with open(filename, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2)
 
 
 history = load_history()
+stock_history = load_stock_history()
 
 response = requests.get(URL, timeout=30)
 response.raise_for_status()
@@ -262,6 +308,13 @@ for article in articles:
             sector = sec
             break
 
+    stock = None
+
+    for stock_name, keywords in STOCK_KEYWORDS.items():
+        if any(word in lower for word in keywords):
+            stock = stock_name
+            break
+
     positive_score = sum(
         score
         for word, score in POSITIVE_SCORES.items()
@@ -277,61 +330,73 @@ for article in articles:
     if positive_score > 0:
 
         if sector != "General":
-
             history["bullish"][sector] = (
                 history["bullish"].get(sector, 0)
                 + positive_score
             )
 
-if stock:
-
-    bullish_stocks[stock] = (
-        bullish_stocks.get(stock, 0)
-        + positive_score
-    )
+        if stock:
+            stock_history["bullish"][stock] = (
+                stock_history["bullish"].get(stock, 0)
+                + positive_score
+            )
 
         opportunities.append({
             "headline": title,
             "sector": sector,
+            "stock": stock,
             "score": positive_score
         })
 
     if negative_score > 0:
 
         if sector != "General":
-
             history["risk"][sector] = (
                 history["risk"].get(sector, 0)
                 + negative_score
             )
-            
-            if stock:
 
-    risk_stocks[stock] = (
-        risk_stocks.get(stock, 0)
-        + negative_score
-    )
-            
+        if stock:
+            stock_history["risk"][stock] = (
+                stock_history["risk"].get(stock, 0)
+                + negative_score
+            )
 
         risks.append({
             "headline": title,
             "sector": sector,
+            "stock": stock,
             "score": negative_score
         })
 
     processed_news.append({
         "headline": title,
         "sector": sector,
+        "stock": stock,
         "source": article.get(
-            "source", {}
-        ).get("name", "Unknown")
+            "source",
+            {}
+        ).get(
+            "name",
+            "Unknown"
+        )
     })
 
 history["lastUpdated"] = datetime.utcnow().strftime(
     "%Y-%m-%d %H:%M UTC"
 )
 
-save_history(history)
+stock_history["lastUpdated"] = history["lastUpdated"]
+
+save_json(
+    "sector-history.json",
+    history
+)
+
+save_json(
+    "stock-history.json",
+    stock_history
+)
 
 top_bullish = [
     {
@@ -361,28 +426,18 @@ top_risk = [
 
 sector_health = {}
 
-all_sectors = set(
-    list(history["bullish"].keys()) +
-    list(history["risk"].keys())
-)
-
-for sector in all_sectors:
+for sector in (
+    set(history["bullish"].keys()) |
+    set(history["risk"].keys())
+):
 
     if sector == "General":
         continue
 
-    bullish_score = history["bullish"].get(
-        sector,
-        0
-    )
-
-    risk_score = history["risk"].get(
-        sector,
-        0
-    )
-
     sector_health[sector] = (
-        bullish_score - risk_score
+        history["bullish"].get(sector, 0)
+        -
+        history["risk"].get(sector, 0)
     )
 
 top_health = sorted(
@@ -397,15 +452,13 @@ top_health = sorted(
     reverse=True
 )[:5]
 
-top_emerging = top_health.copy()
-
 top_bullish_stocks = [
     {
         "stock": k,
         "score": v
     }
     for k, v in sorted(
-        bullish_stocks.items(),
+        stock_history["bullish"].items(),
         key=lambda x: x[1],
         reverse=True
     )
@@ -417,7 +470,7 @@ top_risk_stocks = [
         "score": v
     }
     for k, v in sorted(
-        risk_stocks.items(),
+        stock_history["risk"].items(),
         key=lambda x: x[1],
         reverse=True
     )
@@ -436,8 +489,8 @@ market_data = {
         if top_risk else "None",
 
     "emergingTheme":
-        top_emerging[0]["sector"]
-        if top_emerging else "None",
+        top_health[0]["sector"]
+        if top_health else "None",
 
     "topBullishSectors":
         top_bullish,
@@ -449,8 +502,8 @@ market_data = {
         top_health,
 
     "topEmergingThemes":
-        top_emerging,
-        
+        top_health,
+
     "topBullishStocks":
         top_bullish_stocks,
 
@@ -475,16 +528,9 @@ market_data = {
         processed_news[:50]
 }
 
-with open(
+save_json(
     "news-data.json",
-    "w",
-    encoding="utf-8"
-) as f:
-    json.dump(
-        market_data,
-        f,
-        indent=2
-    )
+    market_data
+)
 
-print("Version 6.2 Intelligence Engine Completed")
-
+print("Version 6.4 Intelligence Engine Completed")
