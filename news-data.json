@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05 15:09 UTC",
+  "lastUpdated": "2026-12-05 15:36 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 326
+      "score": 364
     },
     {
       "sector": "Railways",
@@ -18,27 +18,31 @@
     },
     {
       "sector": "Auto",
-      "score": 49
+      "score": 56
     },
     {
       "sector": "Infrastructure",
-      "score": 49
+      "score": 56
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 218
+      "score": 230
     },
     {
       "sector": "Defence",
       "score": 40
+    },
+    {
+      "sector": "NBFC",
+      "score": 9
     }
   ],
   "topSectorHealth": [
     {
       "sector": "Banking",
-      "score": 108
+      "score": 134
     },
     {
       "sector": "Railways",
@@ -49,18 +53,18 @@
       "score": 84
     },
     {
-      "sector": "Auto",
-      "score": 49
+      "sector": "Infrastructure",
+      "score": 56
     },
     {
-      "sector": "Infrastructure",
-      "score": 49
+      "sector": "Auto",
+      "score": 56
     }
   ],
   "topEmergingThemes": [
     {
       "sector": "Banking",
-      "score": 108
+      "score": 134
     },
     {
       "sector": "Railways",
@@ -71,12 +75,12 @@
       "score": 84
     },
     {
-      "sector": "Auto",
-      "score": 49
+      "sector": "Infrastructure",
+      "score": 56
     },
     {
-      "sector": "Infrastructure",
-      "score": 49
+      "sector": "Auto",
+      "score": 56
     }
   ],
   "topBullishStocks": [
@@ -91,6 +95,10 @@
   ],
   "topRiskStocks": [
     {
+      "stock": "Cholamandalam",
+      "score": 9
+    },
+    {
       "stock": "LIC",
       "score": 3
     }
@@ -101,6 +109,12 @@
       "sector": "General",
       "stock": null,
       "score": 12
+    },
+    {
+      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
+      "sector": "General",
+      "stock": null,
+      "score": 10
     },
     {
       "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
@@ -149,15 +163,15 @@
       "sector": "General",
       "stock": null,
       "score": 7
-    },
-    {
-      "headline": "Jaishankar meets Temasek chairman and Anthropic official to discuss investment and technology cooperation",
-      "sector": "IT",
-      "stock": null,
-      "score": 7
     }
   ],
   "risks": [
+    {
+      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
+      "sector": "NBFC",
+      "stock": "Cholamandalam",
+      "score": 9
+    },
     {
       "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
       "sector": "Banking",
@@ -179,304 +193,354 @@
   ],
   "news": [
     {
+      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
+      "sector": "NBFC",
+      "stock": "Cholamandalam",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-slaps-3-cr-penalty-on-cholamandalam-ms-general-insurance/article71778065.ece"
+    },
+    {
+      "headline": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe",
+      "sector": "Banking",
+      "stock": "LIC",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/flipkart-seeks-rbi-nod-to-transfer-nbfc-licence-to-phonepe/article71778156.ece"
+    },
+    {
+      "headline": "Over 900 BITS Pilani students get job offers in first phase of placements",
+      "sector": "General",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/over-900-bits-pilani-students-get-job-offers-in-first-phase-of-placements/article71778004.ece"
+    },
+    {
+      "headline": "Public listing helps improve management, financial strength: RBI Governor Sanjay Malhotra",
+      "sector": "Banking",
+      "stock": "LIC",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/public-listing-helps-improve-management-financial-strength-rbi-governor-sanjay-malhotra/article71778034.ece"
+    },
+    {
+      "headline": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
+      "sector": "General",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-initiates-prosecution-against-avadhut-sathe-trading-academy/article71777184.ece"
+    },
+    {
+      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
+      "sector": "General",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/patanjali-foods-gets-fssai-order-banning-sale-of-ruchi-no-1-vanaspati-batch-over-safety-concerns-11796395456400.html"
+    },
+    {
+      "headline": "Nvidia shares slide over 6% as AI chip giant is expected to delay quarterly SEC filing",
+      "sector": "General",
+      "stock": null,
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/nvidia-shares-slide-over-6-as-ai-chip-giant-is-expected-to-delay-quarterly-sec-filing-14096436.html"
+    },
+    {
       "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/ncdrc-stays-ccpa-order-against-olas-pre-ride-add-on-feature/article71777986.ece"
     },
     {
       "headline": "Reserve Bank of India to allow banks to raise funds via general-purpose bonds",
       "sector": "Banking",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/reserve-bank-of-india-to-allow-banks-to-raise-funds-via-general-purpose-bonds/article71777738.ece"
     },
     {
       "headline": "More market hours, more questions: Is India ready?",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/more-market-hours-more-questions-is-india-ready/article71777748.ece"
     },
     {
       "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
       "sector": "Banking",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-removes-15-limit-on-fpinri-investment-into-corporate-bonds/article71777478.ece"
     },
     {
       "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/gold-smuggling-rises-in-fy27-as-seizures-in-april-september-exceed-full-fy26/article71777253.ece"
     },
     {
       "headline": "Nykaa Pink Friday Sale draws half a million new customers in first week",
       "sector": "Defence",
       "stock": "HAL",
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/nykaa-pink-friday-sale-draws-half-a-million-new-customers-in-first-week/article71777636.ece"
     },
     {
       "headline": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
       "sector": "Banking",
       "stock": "LIC",
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html"
     },
     {
       "headline": "Repo rate hike threatens \u2018double whammy\u2019 for auto industry",
       "sector": "Banking",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/repo-rate-hike-threatens-double-whammy-for-auto-industry/article71776861.ece"
     },
     {
       "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/todays-paper/tp-economy/gold-smuggling-rises-in-fy27-as-seizures-in-april-september-exceed-full-fy26/article71777253.ece"
     },
     {
       "headline": "50 bps rate hike not enough? More pain ahead? How should investors position money across FDs, bonds and mutual funds?",
       "sector": "General",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/50-bps-rate-hike-not-enough-more-pain-ahead-how-should-investors-position-money-across-fds-bonds-and-mutual-funds-11796391531004.html"
     },
     {
       "headline": "FICCI President Vijay Sankar explains why \u2018trained electricians get better salaries than entry-level engineers\u2019",
       "sector": "Auto",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/industry/human-resource/ficci-president-vijay-sankar-explains-why-trained-electricians-get-better-salaries-than-entry-level-engineers-11796389753920.html"
     },
     {
       "headline": "Sumitomo will develop 18 million square feet in Mumbai by FY36",
       "sector": "Auto",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/sumitomo-will-develop-18-million-square-feet-in-mumbai-by-fy36/article71777494.ece"
     },
     {
       "headline": "Higher borrowing costs to weigh on India Inc, consumer demand",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/higher-borrowing-costs-to-weigh-on-india-inc-consumer-demand/article71777056.ece"
     },
     {
       "headline": "Broker\u2019s call: Milky Mist (Sell)",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/brokers-call-milky-mist-sell/article71777115.ece"
     },
     {
       "headline": "Veritas Finance IPO to open on December 9, price band set at \u20b9333\u2013351",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/veritas-finance-sets-333351-price-band-for-ipo-opening-december-9/article71777028.ece"
     },
     {
       "headline": "Mindspace REIT raises \u20b9500 cr via debentures",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/mindspace-reit-raises-500-cr-via-debentures/article71776928.ece"
     },
     {
       "headline": "Geojit launches fully digital NRI account opening facility",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/geojit-launches-fully-digital-nri-account-opening-facility/article71777012.ece"
     },
     {
       "headline": "New tax residency rules expected to bring objectivity, certainty, say experts",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/new-tax-residency-rules-expected-to-bring-objectivity-certainty-say-experts/article71777058.ece"
     },
     {
       "headline": "Banks shrug off RBI\u2019s 50 bps hike, lead market recovery",
       "sector": "Banking",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/banks-shrug-off-rbis-50-bps-hike-lead-market-recovery/article71777103.ece"
     },
     {
       "headline": "RBI proposes allowing banks to issue general purpose bonds to raise capital",
       "sector": "Banking",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/industry/banking/rbi-proposes-allowing-banks-to-issue-general-purpose-bonds-to-raise-capital-11796385295659.html"
     },
     {
       "headline": "Shalimar Paints gets exchange nod for Infra.Market share swap",
       "sector": "Defence",
       "stock": "HAL",
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/shalimar-paints-gets-exchange-nod-for-inframarket-share-swap/article71777050.ece"
     },
     {
       "headline": "Sugar stocks rise up to 9%; Triveni Engineering, Shree Renuka, Bajaj Hindusthan lead",
       "sector": "General",
       "stock": null,
-      "source": "Moneycontrol"
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/markets/sugar-stocks-rise-up-to-9-triveni-engineering-shree-renuka-bajaj-hindusthan-lead-what-s-driving-the-rally-14096165.html"
     },
     {
       "headline": "SpiceJet loses UK ruling on leased jets as cash-strapped airline's troubles mount",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-loses-uk-ruling-on-leased-jets-as-cash-strapped-airlines-troubles-mount/article71776925.ece"
     },
     {
       "headline": "Rate hike may dampen sales in mid-income, affordable housing segment",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rate-hike-may-dampen-sales-in-mid-income-affordable-housing-segment/article71777034.ece"
     },
     {
       "headline": "AIFs need new exit routes as $26-52 billion secondary supply builds",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/aifs-need-new-exit-routes-as-26-52-billion-secondary-supply-builds/article71776342.ece"
     },
     {
       "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
       "sector": "Banking",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/industry/banking/rbi-talks-aggressive-gold-lenders-falling-prices-strain-repayments-11796382281446.html"
     },
     {
       "headline": "Patanjali Foods vanaspati sample found unsafe in Kolkata; FSSAI bans sale of one batch",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/patanjali-foods-vanaspati-sample-found-unsafe-in-kolkata-fssai-bans-sale-of-one-batch/article71776927.ece"
     },
     {
       "headline": "Encube Ethicals IPO: Should investors consider?",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/encube-ethicals-ipo-should-investors-consider/article71772650.ece"
     },
     {
       "headline": "It\u2019s Electric!",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/specials/auto-focus/its-electric/article71776602.ece"
     },
     {
       "headline": "Bengal realtors say RBI rate hike may hit housing affordability; upbeat about long-term prospects",
       "sector": "Banking",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/bengal-realtors-say-rbi-rate-hike-may-hit-housing-affordability-upbeat-about-long-term-prospects/article71776592.ece"
     },
     {
       "headline": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
       "sector": "Banking",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/rbi-allows-nris-and-ocis-to-invest-in-corporate-bonds-without-limits-what-overseas-indian-investors-should-know-11796383761924.html"
     },
     {
       "headline": "Clarus Capital invests \u20b975 crore in Milestone Gears ahead of IPO",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/clarus-capital-invests-75-crore-in-milestone-gears-ahead-of-ipo/article71776833.ece"
     },
     {
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
       "sector": "Banking",
       "stock": "LIC",
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece"
     },
     {
       "headline": "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
       "sector": "Banking",
       "stock": "Kotak Bank",
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece"
     },
     {
       "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
       "sector": "General",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/cooperative-society-refuses-to-release-10-lakh-fd-over-land-dispute-what-bengaluru-consumer-panel-ordered-11796377787200.html"
     },
     {
       "headline": "Sattva Group aims \u20b9900 crore revenue from luxury housing project in Hyderabad",
       "sector": "Auto",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/sattva-group-aims-900-crore-revenue-from-luxury-housing-project-in-hyderabad/article71776594.ece"
     },
     {
       "headline": "Walmart offers to buy back up to 14% of Flipkart employees' shares as IPO gets delayed",
       "sector": "General",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html"
     },
     {
       "headline": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
       "sector": "General",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html"
     },
     {
       "headline": "ADB approves $525 mn loans for rural roads, higher education projects in Karnataka",
       "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/adb-approves-525-mn-loans-for-rural-roads-higher-education-projects-in-karnataka/article71776412.ece"
     },
     {
       "headline": "Gold loans: RBI urges lenders to take \u2018empathetic view\u2019 of borrowers, says auction should only be used as \u2018last resort\u2019",
       "sector": "Banking",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/gold-loans-rbi-sanjay-malhotra-urges-lenders-empathetic-view-borrowers-use-auction-pledged-gold-should-only-last-resort-11796376304058.html"
     },
     {
       "headline": "Omspace Rocket & Exploration signs \u20b91,634 cr MoU with Gujarat to set up space-tech giga factory",
       "sector": "General",
       "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/science/omspace-rocket-exploration-signs-1634-cr-mou-with-gujarat-to-set-up-space-tech-giga-factory/article71776492.ece"
     },
     {
       "headline": "RBI defends mandatory listing for large NBFCs amid Tata Sons debate",
       "sector": "Banking",
       "stock": null,
-      "source": "Livemint"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/industry/banking/rbi-defends-mandatory-listing-for-large-nbfcs-amid-tata-sons-debate-11796372105616.html"
     },
     {
       "headline": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
       "sector": "Banking",
       "stock": null,
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "These part-time jobs play a major role in student gig economy: WFH options, eligibility, skills required and more",
-      "sector": "General",
-      "stock": null,
-      "source": "Livemint"
-    },
-    {
-      "headline": "Vedanta's Anil Agarwal suggests govt hand management of gold PSUs to private sector. Here's why",
-      "sector": "Metal",
-      "stock": "Vedanta",
-      "source": "Livemint"
-    },
-    {
-      "headline": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
-      "sector": "Banking",
-      "stock": null,
-      "source": "Livemint"
-    },
-    {
-      "headline": "Post Tiger Global ruling by SC: Finmin notifies new tax residency rules",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Banks lift markets after RBI\u2019s surprise 50 bps rate hike",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
-      "sector": "Auto",
-      "stock": "TVS Motor",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "NHEV to set up 271 charging stations across 5,500 km of national highways",
-      "sector": "Infrastructure",
-      "stock": null,
-      "source": "BusinessLine"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/tata-sons-row-rbi-lays-out-virtues-of-listing-says-will-enforce-rules-as-per-laid-out-statutes/article71776432.ece"
     }
   ]
 }
