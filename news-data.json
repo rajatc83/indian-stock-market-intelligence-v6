@@ -1,44 +1,66 @@
 {
-  "lastUpdated": "2026-12-05 11:30 UTC",
+  "lastUpdated": "2026-12-05 11:48 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
-  "emergingTheme": "Banking",
+  "emergingTheme": "Railways",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 66
+      "score": 76
     },
     {
       "sector": "Railways",
-      "score": 64
+      "score": 72
     },
     {
       "sector": "Telecom",
-      "score": 56
+      "score": 63
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 98
+      "score": 104
     },
     {
       "sector": "Defence",
       "score": 40
     }
   ],
-  "topEmergingThemes": [
-    {
-      "sector": "Banking",
-      "score": 66
-    },
+  "topSectorHealth": [
     {
       "sector": "Railways",
-      "score": 64
+      "score": 72
     },
     {
       "sector": "Telecom",
-      "score": 56
+      "score": 63
+    },
+    {
+      "sector": "Banking",
+      "score": -28
+    },
+    {
+      "sector": "Defence",
+      "score": -40
+    }
+  ],
+  "topEmergingThemes": [
+    {
+      "sector": "Railways",
+      "score": 72
+    },
+    {
+      "sector": "Telecom",
+      "score": 63
+    },
+    {
+      "sector": "Banking",
+      "score": -28
+    },
+    {
+      "sector": "Defence",
+      "score": -40
     }
   ],
   "opportunities": [
@@ -111,6 +133,21 @@
     }
   ],
   "news": [
+    {
+      "headline": "Bengal realtors say RBI rate hike may hit housing affordability; upbeat about long-term prospects",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Clarus Capital invests \u20b975 crore in Milestone Gears ahead of IPO",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
       "sector": "General",
@@ -344,21 +381,6 @@
     {
       "headline": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
       "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Prime Minister to visit Andhra Pradesh and Tamil Nadu from December 4 to 6",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Warren Buffett: How the 'Sage of Omaha' represents the best of American capitalism",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
-      "sector": "Pharma",
       "source": "Livemint"
     }
   ]
