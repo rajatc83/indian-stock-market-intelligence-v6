@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05 06:01 UTC",
+  "lastUpdated": "2026-12-05 06:49 UTC",
   "bullishSector": "General",
   "riskSector": "Banking",
   "emergingTheme": "General",
@@ -10,25 +10,25 @@
     },
     {
       "sector": "Railways",
-      "score": 32
-    },
-    {
-      "sector": "Telecom",
-      "score": 28
+      "score": 40
     },
     {
       "sector": "Banking",
-      "score": 26
+      "score": 36
+    },
+    {
+      "sector": "Telecom",
+      "score": 35
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 64
+      "score": 80
     },
     {
       "sector": "Defence",
-      "score": 32
+      "score": 40
     },
     {
       "sector": "General",
@@ -42,15 +42,15 @@
     },
     {
       "sector": "Railways",
-      "score": 32
-    },
-    {
-      "sector": "Telecom",
-      "score": 28
+      "score": 40
     },
     {
       "sector": "Banking",
-      "score": 26
+      "score": 36
+    },
+    {
+      "sector": "Telecom",
+      "score": 35
     }
   ],
   "opportunities": [
@@ -75,6 +75,11 @@
       "score": 8
     },
     {
+      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
+      "sector": "General",
+      "score": 7
+    },
+    {
       "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
       "sector": "Banking",
       "score": 7
@@ -97,11 +102,6 @@
     {
       "headline": "JioBlackRock Advantage World Equity Fund through GIFT City: How it works, minimum investment and more",
       "sector": "Telecom",
-      "score": 7
-    },
-    {
-      "headline": "PPF vs NSC: Can you invest \u20b910 lakh in both schemes? Check interest rates, investment limits and tax benefits",
-      "sector": "General",
       "score": 7
     }
   ],
@@ -133,6 +133,11 @@
     }
   ],
   "news": [
+    {
+      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
       "sector": "Banking",
@@ -375,11 +380,6 @@
     },
     {
       "headline": "Redemptions, global sell-off prompt MFs to reopen overseas funds",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Retail investment in G-Secs: More measures needed to popularise it",
       "sector": "General",
       "source": "BusinessLine"
     }
