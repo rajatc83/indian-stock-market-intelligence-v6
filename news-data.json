@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05 19:22 UTC",
+  "lastUpdated": "2026-12-05 19:28 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -96,6 +96,13 @@
   "opportunities": [],
   "risks": [],
   "news": [
+    {
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
+    },
     {
       "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
       "sector": "Pharma",
