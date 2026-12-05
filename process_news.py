@@ -330,6 +330,8 @@ def save_json(filename, data):
 
 
 history = load_history()
+with open("company_master.json", "r") as f:
+    COMPANY_MASTER = json.load(f)
 stock_history = load_stock_history()
 
 response = requests.get(URL, timeout=30)
@@ -359,7 +361,21 @@ for article in articles:
 
     stock = None
 
-    for stock_name, keywords in STOCK_KEYWORDS.items():
+for sector_name, company_list in COMPANY_MASTER.items():
+
+    for company in company_list:
+
+        if company.lower() in lower:
+
+            stock = company
+
+            if sector == "General":
+                sector = sector_name
+
+            break
+
+    if stock:
+        break
         if any(word in lower for word in keywords):
             stock = stock_name
             break
