@@ -313,6 +313,7 @@ ${item.sector}
 Score:
 <b>${item.score}</b>
 
+${item.url ? `
 <br><br>
 
 <a href="${item.url}"
@@ -320,16 +321,16 @@ target="_blank"
 style="color:#60a5fa;">
 Read Original Article
 </a>
+` : ''}
 
 </div>
 `;
-
 
 });
 
 document.getElementById("opportunities").innerHTML =
 oppHtml;
-
+    
 let riskNewsHtml = '';
 
 (data.risks || []).forEach(item => {
@@ -349,6 +350,7 @@ ${item.sector}
 Score:
 <b>${item.score}</b>
 
+${item.url ? `
 <br><br>
 
 <a href="${item.url}"
@@ -356,6 +358,7 @@ target="_blank"
 style="color:#60a5fa;">
 Read Original Article
 </a>
+` : ''}
 
 </div>
 `;
