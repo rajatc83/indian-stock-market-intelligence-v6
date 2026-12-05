@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05 14:54 UTC",
+  "lastUpdated": "2026-12-05 15:09 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
-  "emergingTheme": "Railways",
+  "emergingTheme": "Banking",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 288
+      "score": 326
     },
     {
       "sector": "Railways",
@@ -18,17 +18,17 @@
     },
     {
       "sector": "Auto",
-      "score": 42
+      "score": 49
     },
     {
       "sector": "Infrastructure",
-      "score": 42
+      "score": 49
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 206
+      "score": 218
     },
     {
       "sector": "Defence",
@@ -37,6 +37,10 @@
   ],
   "topSectorHealth": [
     {
+      "sector": "Banking",
+      "score": 108
+    },
+    {
       "sector": "Railways",
       "score": 96
     },
@@ -45,20 +49,20 @@
       "score": 84
     },
     {
-      "sector": "Banking",
-      "score": 82
-    },
-    {
       "sector": "Auto",
-      "score": 42
+      "score": 49
     },
     {
-      "sector": "IT",
-      "score": 42
+      "sector": "Infrastructure",
+      "score": 49
     }
   ],
   "topEmergingThemes": [
     {
+      "sector": "Banking",
+      "score": 108
+    },
+    {
       "sector": "Railways",
       "score": 96
     },
@@ -67,31 +71,36 @@
       "score": 84
     },
     {
-      "sector": "Banking",
-      "score": 82
-    },
-    {
       "sector": "Auto",
-      "score": 42
+      "score": 49
     },
     {
-      "sector": "IT",
-      "score": 42
+      "sector": "Infrastructure",
+      "score": 49
     }
   ],
   "topBullishStocks": [
     {
       "stock": "TVS Motor",
       "score": 7
+    },
+    {
+      "stock": "LIC",
+      "score": 2
     }
   ],
-  "topRiskStocks": [],
+  "topRiskStocks": [
+    {
+      "stock": "LIC",
+      "score": 3
+    }
+  ],
   "opportunities": [
     {
       "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
       "sector": "General",
       "stock": null,
-      "score": 13
+      "score": 12
     },
     {
       "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
@@ -164,7 +173,7 @@
     {
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
       "sector": "Banking",
-      "stock": null,
+      "stock": "LIC",
       "score": 3
     }
   ],
@@ -208,7 +217,7 @@
     {
       "headline": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
       "sector": "Banking",
-      "stock": null,
+      "stock": "LIC",
       "source": "Livemint"
     },
     {
@@ -364,13 +373,13 @@
     {
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
       "sector": "Banking",
-      "stock": null,
+      "stock": "LIC",
       "source": "BusinessLine"
     },
     {
       "headline": "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
       "sector": "Banking",
-      "stock": null,
+      "stock": "Kotak Bank",
       "source": "BusinessLine"
     },
     {
@@ -436,7 +445,7 @@
     {
       "headline": "Vedanta's Anil Agarwal suggests govt hand management of gold PSUs to private sector. Here's why",
       "sector": "Metal",
-      "stock": null,
+      "stock": "Vedanta",
       "source": "Livemint"
     },
     {
