@@ -1,59 +1,52 @@
 {
-  "lastUpdated": "2026-12-05 06:49 UTC",
-  "bullishSector": "General",
+  "lastUpdated": "2026-12-05 11:16 UTC",
+  "bullishSector": "Railways",
   "riskSector": "Banking",
-  "emergingTheme": "General",
+  "emergingTheme": "Railways",
   "topBullishSectors": [
     {
-      "sector": "General",
-      "score": 222
-    },
-    {
       "sector": "Railways",
-      "score": 40
+      "score": 48
     },
     {
       "sector": "Banking",
-      "score": 36
+      "score": 46
     },
     {
       "sector": "Telecom",
-      "score": 35
+      "score": 42
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 80
+      "score": 86
     },
     {
       "sector": "Defence",
       "score": 40
-    },
-    {
-      "sector": "General",
-      "score": 26
     }
   ],
   "topEmergingThemes": [
     {
-      "sector": "General",
-      "score": 222
-    },
-    {
       "sector": "Railways",
-      "score": 40
+      "score": 48
     },
     {
       "sector": "Banking",
-      "score": 36
+      "score": 46
     },
     {
       "sector": "Telecom",
-      "score": 35
+      "score": 42
     }
   ],
   "opportunities": [
+    {
+      "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
+      "sector": "General",
+      "score": 10
+    },
     {
       "headline": "Court orders AIA Engineering to recall products in Tega trade-secret dispute",
       "sector": "General",
@@ -65,14 +58,24 @@
       "score": 9
     },
     {
-      "headline": "Puma ropes in Vaibhav Sooryavanshi as brand ambassador in multi-year deal",
-      "sector": "General",
-      "score": 9
-    },
-    {
       "headline": "Railway Ministry spends 3/4th of capex BE in April-Oct",
       "sector": "Railways",
       "score": 8
+    },
+    {
+      "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
+      "sector": "General",
+      "score": 7
+    },
+    {
+      "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
+      "sector": "General",
+      "score": 7
+    },
+    {
+      "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
+      "sector": "General",
+      "score": 7
     },
     {
       "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
@@ -88,21 +91,6 @@
       "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
       "sector": "General",
       "score": 7
-    },
-    {
-      "headline": "Jaishankar meets Temasek chairman and Anthropic official to discuss investment and technology cooperation",
-      "sector": "General",
-      "score": 7
-    },
-    {
-      "headline": "Retail investment in G-Secs: More measures needed to popularise it",
-      "sector": "General",
-      "score": 7
-    },
-    {
-      "headline": "JioBlackRock Advantage World Equity Fund through GIFT City: How it works, minimum investment and more",
-      "sector": "Telecom",
-      "score": 7
     }
   ],
   "risks": [
@@ -112,27 +100,162 @@
       "score": 10
     },
     {
-      "headline": "Debt mutual funds: Align your fund choice with your time horizon as RBI rate hike looms, says Praveen Jain of HDFC AMC",
-      "sector": "Banking",
-      "score": 10
-    },
-    {
-      "headline": "India\u2019s food warning labels need a behavior-change push",
-      "sector": "Defence",
-      "score": 8
-    },
-    {
       "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
       "sector": "Banking",
       "score": 6
     },
     {
-      "headline": "Rupee falls 2 paise to close at 92.97 against US dollar",
+      "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
       "sector": "General",
       "score": 3
     }
   ],
   "news": [
+    {
+      "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
+      "sector": "Banking",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Sattva Group aims \u20b9900 crore revenue from luxury housing project in Hyderabad",
+      "sector": "Auto",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Walmart offers to buy back up to 14% of Flipkart employees' shares as IPO gets delayed",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "ADB approves $525 mn loans for rural roads, higher education projects in Karnataka",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Gold loans: RBI urges lenders to take \u2018empathetic view\u2019 of borrowers, says auction should only be used as \u2018last resort\u2019",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Omspace Rocket & Exploration signs \u20b91,634 cr MoU with Gujarat to set up space-tech giga factory",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI defends mandatory listing for large NBFCs amid Tata Sons debate",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "These part-time jobs play a major role in student gig economy: WFH options, eligibility, skills required and more",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Vedanta's Anil Agarwal suggests govt hand management of gold PSUs to private sector. Here's why",
+      "sector": "Metal",
+      "source": "Livemint"
+    },
+    {
+      "headline": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Post Tiger Global ruling by SC: Finmin notifies new tax residency rules",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Banks lift markets after RBI\u2019s surprise 50 bps rate hike",
+      "sector": "Banking",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "NHEV to set up 271 charging stations across 5,500 km of national highways",
+      "sector": "Auto",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Inside the Flipkart reset: Can Rohit Bhagat finally get Flipkart to deliver for Walmart?",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Gold loan stress surfaces: Why Fedfina, Bajaj Finance and DCB Bank are auctioning pledged jewellery",
+      "sector": "Banking",
+      "source": "Livemint"
+    },
+    {
+      "headline": "RBI delivers a decisive 50 bps hike, anchoring markets with growth optimism",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI MPC meeting decision on bonds, fintech companies: What Governor Sanjay Malhotra said in rate hike speech",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "SpiceJet's scheduled flight operations remain uncertain",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI plans to widen account aggregator framework",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "No FDEs on the market? Indian IT is making its own",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "RBI hikes repo rate by 50 bps: What it means for loan borrowers and stock markets",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
       "sector": "General",
@@ -237,151 +360,6 @@
       "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
       "sector": "Pharma",
       "source": "Livemint"
-    },
-    {
-      "headline": "JSW flags off dream drive, aims 1 mn annual car sales by 2030",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Indian stocks to open on flat note as all eyes on RBI",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Stocks to focus today: Tech Mahindra, IEX, Dr Reddy\u2019s, IREDA, Refex Ind, NBCC, TVS Motor and others",
-      "sector": "Pharma",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Sensex today | Stock Market Live: Stock to buy today: Adani Ports and SEZ\u00a0(\u20b91,914.60)",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Big on size, short on buyers: Inside India\u2019s \u20b962-trillion bond market trap",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Electronics startups join hands to overcome supply chain disruptions",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "COP31 could not deliver a pact, but India Inc. can lead on climate action in the national interest",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "NBFCs turn to AI to speed up turnaround time amid digital marketplace adoption",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "BL Morning Report | Top Business & Market Headlines Today | December 04, 2026",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Large-cap mutual funds top equity categories in Nov 2026: Mirae Asset, DSP lead the top 10 funds ranking, see full list",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Fadnavis nudges JSW\u2019s Sajjan Jindal to fast-track Nagpur battery module project",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Jaishankar meets Temasek chairman and Anthropic official to discuss investment and technology cooperation",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Hyatt partners Valley Mist Ventures for luxury resort in Munnar",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Who will replace Jensen Huang? \u2018Wrong person today\u2019, Why Nvidia CEO refuses to name a successor",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "India\u2019s space and geospatial market set to reach \u20b91.06 lakh crore by 2030",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Jensen Huang acknowledges Nvidia chips were smuggled through a complex supply chain",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Quantum computers could break today\u2019s encryption: Why cybersecurity agencies are urging an urgent upgrade",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "SpiceJet grounds all flights as financial stress deepens",
-      "sector": "General",
-      "source": "Moneycontrol"
-    },
-    {
-      "headline": "\u20b915,000 monthly SIP with 10% annual step-up: How investors can build a \u20b91 crore corpus through disciplined investing",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Agri-staples company Halder Venture to leverage agri-tech to trim cost of organic rice production",
-      "sector": "Defence",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Tech Mahindra and Google Cloud Expands Partnership to Scale Gemini Across Global Enterprises",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "SpiceJet\u2019s scheduled operations halt amid cash crunch",
-      "sector": "Defence",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Editorial. Grey area",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "CIEL HR raises growth capital to fund next phase of growth",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Flipkart announces ESOP liquidity programme, salary restructuring for senior executives",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Flipkart taps financial services veteran Rohit Bhagat to steer\u00a0growth",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Court orders AIA Engineering to recall products in Tega trade-secret dispute",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "2027 APEX Awards: Emirates, with Starlink-powered live TV service, named world\u2019s best for inflight entertainment",
-      "sector": "Power",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Redemptions, global sell-off prompt MFs to reopen overseas funds",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ]
 }
