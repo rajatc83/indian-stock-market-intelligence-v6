@@ -1,13 +1,11 @@
 {
   "bullish": {
-    "General": 222,
     "Banking": 36,
     "Railways": 40,
     "Telecom": 35
   },
   "risk": {
     "Banking": 80,
-    "General": 26,
     "Defence": 40
   },
   "lastUpdated": "2026-12-05 06:49 UTC"
