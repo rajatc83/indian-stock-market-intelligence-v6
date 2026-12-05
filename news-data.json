@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05 18:51 UTC",
+  "lastUpdated": "2026-12-05 19:22 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -91,492 +91,108 @@
       "score": 79
     }
   ],
-  "topBullishStocks": [
-    {
-      "stock": "TVS Motor",
-      "score": 7
-    },
-    {
-      "stock": "LIC",
-      "score": 2
-    }
-  ],
-  "topRiskStocks": [
-    {
-      "stock": "Cholamandalam",
-      "score": 9
-    },
-    {
-      "stock": "LIC",
-      "score": 3
-    }
-  ],
-  "opportunities": [
-    {
-      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
-      "sector": "General",
-      "stock": null,
-      "score": 12,
-      "url": "https://www.thehindubusinessline.com/news/ncdrc-stays-ccpa-order-against-olas-pre-ride-add-on-feature/article71777986.ece"
-    },
-    {
-      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
-      "sector": "General",
-      "stock": null,
-      "score": 10,
-      "url": "https://www.livemint.com/companies/news/patanjali-foods-gets-fssai-order-banning-sale-of-ruchi-no-1-vanaspati-batch-over-safety-concerns-11796395456400.html"
-    },
-    {
-      "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
-      "sector": "General",
-      "stock": null,
-      "score": 10,
-      "url": "https://www.livemint.com/money/cooperative-society-refuses-to-release-10-lakh-fd-over-land-dispute-what-bengaluru-consumer-panel-ordered-11796377787200.html"
-    },
-    {
-      "headline": "PRISM IPO: OYO parent company to raise up to \u20b93,350 crore, eyes December launch; check FY26 revenue, profit, key details",
-      "sector": "Auto",
-      "stock": null,
-      "score": 8,
-      "url": "https://www.livemint.com/companies/news/prism-ipo-oyo-parent-company-to-raise-up-to-3-350-crore-eyes-december-launch-check-fy26-revenue-profit-key-details-11796404510201.html"
-    },
-    {
-      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
-      "sector": "Power",
-      "stock": null,
-      "score": 8,
-      "url": "https://www.livemint.com/companies/news/msedcl-ipo-state-owned-power-distributor-to-raise-10-000-cr-by-feb-check-fy26-revenue-debt-and-profit-11796397950160.html"
-    },
-    {
-      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
-      "sector": "Renewables",
-      "stock": null,
-      "score": 8,
-      "url": "https://www.livemint.com/companies/people/who-is-devyani-jaipuria-rj-corp-appoints-new-director-to-lead-its-1-5-billion-solar-energy-expansion-across-africa-11796398106651.html"
-    },
-    {
-      "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
-      "sector": "Banking",
-      "stock": null,
-      "score": 7,
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-removes-15-limit-on-fpinri-investment-into-corporate-bonds/article71777478.ece"
-    },
-    {
-      "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
-      "sector": "Auto",
-      "stock": "TVS Motor",
-      "score": 7,
-      "url": "https://www.thehindubusinessline.com/companies/tvs-motor-to-double-indonesia-manufacturing-capacity-to-5-lakh-units-with-50-million-investment/article71776323.ece"
-    },
-    {
-      "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 7,
-      "url": "https://www.thehindubusinessline.com/economy/logistics/adani-plans-new-port-in-gujarat-eyes-2-3-lakh-crore-investment-in-mundra/article71771705.ece"
-    },
-    {
-      "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
-      "sector": "Banking",
-      "stock": null,
-      "score": 7,
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-eases-foreign-investment-norms-removes-investment-limits-for-nris-ocis/article71776066.ece"
-    }
-  ],
-  "risks": [
-    {
-      "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 10,
-      "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html"
-    },
-    {
-      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
-      "sector": "Power",
-      "stock": null,
-      "score": 10,
-      "url": "https://www.livemint.com/companies/news/msedcl-ipo-state-owned-power-distributor-to-raise-10-000-cr-by-feb-check-fy26-revenue-debt-and-profit-11796397950160.html"
-    },
-    {
-      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
-      "sector": "NBFC",
-      "stock": "Cholamandalam",
-      "score": 9,
-      "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-slaps-3-cr-penalty-on-cholamandalam-ms-general-insurance/article71778065.ece"
-    },
-    {
-      "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
-      "sector": "Banking",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.thehindubusinessline.com/markets/it-gains-fail-to-offset-bank-losses-as-markets-await-rbi-rate-decision/article71775772.ece"
-    },
-    {
-      "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.livemint.com/industry/banking/rbi-talks-aggressive-gold-lenders-falling-prices-strain-repayments-11796382281446.html"
-    },
-    {
-      "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-      "sector": "Banking",
-      "stock": "LIC",
-      "score": 3,
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece"
-    }
-  ],
+  "topBullishStocks": [],
+  "topRiskStocks": [],
+  "opportunities": [],
+  "risks": [],
   "news": [
     {
-      "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
-      "sector": "Infrastructure",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Sold jointly inherited property with siblings? ITAT clarifies the \u20b950 lakh reassessment threshold for co-owners",
-      "sector": "General",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/sold-jointly-inherited-property-with-siblings-itat-clarifies-the-50-lakh-reassessment-threshold-for-coowners-11796405173117.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "PRISM IPO: OYO parent company to raise up to \u20b93,350 crore, eyes December launch; check FY26 revenue, profit, key details",
-      "sector": "Auto",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/prism-ipo-oyo-parent-company-to-raise-up-to-3-350-crore-eyes-december-launch-check-fy26-revenue-profit-key-details-11796404510201.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines",
-      "sector": "Banking",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/sending-money-abroad-from-india-new-rbi-rules-require-banks-to-disclose-forex-charges-documents-and-timelines-11796403246825.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "RBI\u2019s rate panel hikes repo rate by 50 bps to curb inflation",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rbis-rate-panel-hikes-repo-rate-by-50-bps-to-curb-inflation/article71776886.ece"
-    },
-    {
-      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
-      "sector": "Power",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/msedcl-ipo-state-owned-power-distributor-to-raise-10-000-cr-by-feb-check-fy26-revenue-debt-and-profit-11796397950160.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
-      "sector": "Renewables",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/people/who-is-devyani-jaipuria-rj-corp-appoints-new-director-to-lead-its-1-5-billion-solar-energy-expansion-across-africa-11796398106651.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Microsoft offers buyouts to 60,000 staff as CEO Satya Nadella flags AI workforce shift: 'You can vote with your feet'",
-      "sector": "General",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/industry/infotech/microsoft-offers-buyouts-to-60-000-staff-as-ceo-satya-nadella-flags-ai-workforce-shift-you-can-vote-with-your-feet-11796396710428.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Equity capital gains tax needs a better balance",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/equity-capital-gains-tax-needs-a-better-balance/article71778262.ece"
-    },
-    {
-      "headline": "Edelweiss Altiva SIF NFO: What the new long-short multi-asset fund offers and how it will invest your money",
-      "sector": "General",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/edelweiss-altiva-sif-nfo-what-the-new-long-short-multi-asset-fund-offers-and-how-it-will-invest-your-money-11796389536215.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "SC clears decks for Adani\u2019s Dharavi redevelopment project, dismisses UAE-based Seclink\u2019s appeal",
-      "sector": "Auto",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/sc-clears-decks-for-adanis-dharavi-redevelopment-project-dismisses-uae-based-seclinks-appeal/article71777930.ece"
-    },
-    {
-      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
-      "sector": "NBFC",
-      "stock": "Cholamandalam",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/irdai-slaps-3-cr-penalty-on-cholamandalam-ms-general-insurance/article71778065.ece"
-    },
-    {
-      "headline": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe",
-      "sector": "Banking",
-      "stock": "LIC",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/flipkart-seeks-rbi-nod-to-transfer-nbfc-licence-to-phonepe/article71778156.ece"
-    },
-    {
-      "headline": "Over 900 BITS Pilani students get job offers in first phase of placements",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/info-tech/over-900-bits-pilani-students-get-job-offers-in-first-phase-of-placements/article71778004.ece"
-    },
-    {
-      "headline": "Public listing helps improve management, financial strength: RBI Governor Sanjay Malhotra",
-      "sector": "Banking",
-      "stock": "LIC",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/public-listing-helps-improve-management-financial-strength-rbi-governor-sanjay-malhotra/article71778034.ece"
-    },
-    {
-      "headline": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-initiates-prosecution-against-avadhut-sathe-trading-academy/article71777184.ece"
-    },
-    {
-      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
-      "sector": "General",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/patanjali-foods-gets-fssai-order-banning-sale-of-ruchi-no-1-vanaspati-batch-over-safety-concerns-11796395456400.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Nvidia shares slide over 6% as AI chip giant is expected to delay quarterly SEC filing",
-      "sector": "General",
-      "stock": null,
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/nvidia-shares-slide-over-6-as-ai-chip-giant-is-expected-to-delay-quarterly-sec-filing-14096436.html"
-    },
-    {
-      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/ncdrc-stays-ccpa-order-against-olas-pre-ride-add-on-feature/article71777986.ece"
-    },
-    {
-      "headline": "Reserve Bank of India to allow banks to raise funds via general-purpose bonds",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/reserve-bank-of-india-to-allow-banks-to-raise-funds-via-general-purpose-bonds/article71777738.ece"
-    },
-    {
-      "headline": "More market hours, more questions: Is India ready?",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/more-market-hours-more-questions-is-india-ready/article71777748.ece"
-    },
-    {
-      "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-removes-15-limit-on-fpinri-investment-into-corporate-bonds/article71777478.ece"
-    },
-    {
-      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/gold-smuggling-rises-in-fy27-as-seizures-in-april-september-exceed-full-fy26/article71777253.ece"
-    },
-    {
-      "headline": "Nykaa Pink Friday Sale draws half a million new customers in first week",
-      "sector": "Defence",
-      "stock": "HAL",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/nykaa-pink-friday-sale-draws-half-a-million-new-customers-in-first-week/article71777636.ece"
-    },
-    {
-      "headline": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
-      "sector": "Banking",
-      "stock": "LIC",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html"
-    },
-    {
-      "headline": "Repo rate hike threatens \u2018double whammy\u2019 for auto industry",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/repo-rate-hike-threatens-double-whammy-for-auto-industry/article71776861.ece"
-    },
-    {
-      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/todays-paper/tp-economy/gold-smuggling-rises-in-fy27-as-seizures-in-april-september-exceed-full-fy26/article71777253.ece"
-    },
-    {
-      "headline": "50 bps rate hike not enough? More pain ahead? How should investors position money across FDs, bonds and mutual funds?",
-      "sector": "General",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/50-bps-rate-hike-not-enough-more-pain-ahead-how-should-investors-position-money-across-fds-bonds-and-mutual-funds-11796391531004.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "FICCI President Vijay Sankar explains why \u2018trained electricians get better salaries than entry-level engineers\u2019",
-      "sector": "Auto",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/industry/human-resource/ficci-president-vijay-sankar-explains-why-trained-electricians-get-better-salaries-than-entry-level-engineers-11796389753920.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Sumitomo will develop 18 million square feet in Mumbai by FY36",
-      "sector": "Auto",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/sumitomo-will-develop-18-million-square-feet-in-mumbai-by-fy36/article71777494.ece"
-    },
-    {
-      "headline": "Higher borrowing costs to weigh on India Inc, consumer demand",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/higher-borrowing-costs-to-weigh-on-india-inc-consumer-demand/article71777056.ece"
-    },
-    {
-      "headline": "Broker\u2019s call: Milky Mist (Sell)",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/brokers-call-milky-mist-sell/article71777115.ece"
-    },
-    {
-      "headline": "Veritas Finance IPO to open on December 9, price band set at \u20b9333\u2013351",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/veritas-finance-sets-333351-price-band-for-ipo-opening-december-9/article71777028.ece"
-    },
-    {
-      "headline": "Mindspace REIT raises \u20b9500 cr via debentures",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/mindspace-reit-raises-500-cr-via-debentures/article71776928.ece"
-    },
-    {
-      "headline": "Geojit launches fully digital NRI account opening facility",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/geojit-launches-fully-digital-nri-account-opening-facility/article71777012.ece"
-    },
-    {
-      "headline": "New tax residency rules expected to bring objectivity, certainty, say experts",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/new-tax-residency-rules-expected-to-bring-objectivity-certainty-say-experts/article71777058.ece"
-    },
-    {
-      "headline": "Banks shrug off RBI\u2019s 50 bps hike, lead market recovery",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/banks-shrug-off-rbis-50-bps-hike-lead-market-recovery/article71777103.ece"
-    },
-    {
-      "headline": "RBI proposes allowing banks to issue general purpose bonds to raise capital",
-      "sector": "Banking",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/industry/banking/rbi-proposes-allowing-banks-to-issue-general-purpose-bonds-to-raise-capital-11796385295659.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Shalimar Paints gets exchange nod for Infra.Market share swap",
-      "sector": "Defence",
-      "stock": "HAL",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/shalimar-paints-gets-exchange-nod-for-inframarket-share-swap/article71777050.ece"
-    },
-    {
-      "headline": "Sugar stocks rise up to 9%; Triveni Engineering, Shree Renuka, Bajaj Hindusthan lead",
-      "sector": "General",
-      "stock": null,
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/news/business/markets/sugar-stocks-rise-up-to-9-triveni-engineering-shree-renuka-bajaj-hindusthan-lead-what-s-driving-the-rally-14096165.html"
-    },
-    {
-      "headline": "SpiceJet loses UK ruling on leased jets as cash-strapped airline's troubles mount",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-loses-uk-ruling-on-leased-jets-as-cash-strapped-airlines-troubles-mount/article71776925.ece"
-    },
-    {
-      "headline": "Rate hike may dampen sales in mid-income, affordable housing segment",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rate-hike-may-dampen-sales-in-mid-income-affordable-housing-segment/article71777034.ece"
-    },
-    {
-      "headline": "AIFs need new exit routes as $26-52 billion secondary supply builds",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/aifs-need-new-exit-routes-as-26-52-billion-secondary-supply-builds/article71776342.ece"
-    },
-    {
-      "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
-      "sector": "Banking",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/industry/banking/rbi-talks-aggressive-gold-lenders-falling-prices-strain-repayments-11796382281446.html"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     },
     {
-      "headline": "Patanjali Foods vanaspati sample found unsafe in Kolkata; FSSAI bans sale of one batch",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/patanjali-foods-vanaspati-sample-found-unsafe-in-kolkata-fssai-bans-sale-of-one-batch/article71776927.ece"
-    },
-    {
-      "headline": "Encube Ethicals IPO: Should investors consider?",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/encube-ethicals-ipo-should-investors-consider/article71772650.ece"
-    },
-    {
-      "headline": "It\u2019s Electric!",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/specials/auto-focus/its-electric/article71776602.ece"
-    },
-    {
-      "headline": "Bengal realtors say RBI rate hike may hit housing affordability; upbeat about long-term prospects",
-      "sector": "Banking",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/real-estate/bengal-realtors-say-rbi-rate-hike-may-hit-housing-affordability-upbeat-about-long-term-prospects/article71776592.ece"
-    },
-    {
-      "headline": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
-      "sector": "Banking",
+      "headline": "Pharma, health-techs make a beeline for top AI talent at IITs",
+      "sector": "Pharma",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/rbi-allows-nris-and-ocis-to-invest-in-corporate-bonds-without-limits-what-overseas-indian-investors-should-know-11796383761924.html"
-    },
-    {
-      "headline": "Clarus Capital invests \u20b975 crore in Milestone Gears ahead of IPO",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/clarus-capital-invests-75-crore-in-milestone-gears-ahead-of-ipo/article71776833.ece"
+      "url": "https://www.livemint.com/industry/human-resource/iit-placements-campus-hiring-ai-jobs-11796114100064.html"
     }
   ]
 }
