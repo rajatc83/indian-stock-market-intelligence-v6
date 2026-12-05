@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Stock Market Intelligence V6</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0b1220;
+    color:white;
+}
+
+header{
+    background:#111827;
+    padding:20px;
+}
+
+h1{
+    margin:0;
+}
+
+.container{
+    width:95%;
+    margin:auto;
+}
+
+.section{
+    background:#1f2937;
+    border-radius:12px;
+    padding:20px;
+    margin-top:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.item{
+    background:#111827;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+}
+
+.green{
+    color:#22c55e;
+}
+
+.red{
+    color:#ef4444;
+}
+
+.blue{
+    color:#60a5fa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>📈 Indian Stock Market Intelligence V6</h1>
+</header>
+
+<div class="container">
+
+<div class="section">
+<div id="overview">Loading...</div>
+</div>
+
+<div class="grid">
+
+<div class="section">
+<h2 class="green">🔥 Top Bullish Sectors</h2>
+<div id="bullish"></div>
+</div>
+
+<div class="section">
+<h2 class="red">⚠️ Top Risk Sectors</h2>
+<div id="risk"></div>
+</div>
+
+<div class="section">
+<h2 class="blue">🚀 Emerging Themes</h2>
+<div id="emerging"></div>
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="section">
+<h2 class="green">✅ Top Opportunities</h2>
+<div id="opportunities"></div>
+</div>
+
+<div class="section">
+<h2 class="red">❌ Top Risks</h2>
+<div id="risks"></div>
+</div>
+
+</div>
+
+<div class="section">
+<h2>📰 Latest Market News</h2>
+<div id="news"></div>
+</div>
+
+</div>
+
+<script>
+
+fetch('news-data.json')
+.then(response => response.json())
+.then(data => {
+
+document.getElementById('overview').innerHTML = `
+<b>Last Updated:</b> ${data.lastUpdated}<br><br>
+
+<b>Bullish Sector:</b> ${data.bullishSector}<br>
+
+<b>Risk Sector:</b> ${data.riskSector}<br>
+
+<b>Emerging Theme:</b> ${data.emergingTheme}
+`;
+
+let bullishHtml = '';
+
+(data.topBullishSectors || []).forEach(item => {
+
+bullishHtml += `
+<div class="item">
+${item.sector} :
+<b>${item.score}</b>
+</div>
+`;
+
+});
+
+document.getElementById('bullish').innerHTML =
+bullishHtml;
+
+let riskHtml = '';
+
+(data.topRiskSectors || []).forEach(item => {
+
+riskHtml += `
+<div class="item">
+${item.sector} :
+<b>${item.score}</b>
+</div>
+`;
+
+});
+
+document.getElementById('risk').innerHTML =
+riskHtml;
+
+let emergingHtml = '';
+
+(data.topEmergingThemes || []).forEach(item => {
+
+emergingHtml += `
+<div class="item">
+${item.sector} :
+<b>${item.score}</b>
+</div>
+`;
+
+});
+
+document.getElementById('emerging').innerHTML =
+emergingHtml;
+
+let oppHtml = '';
+
+(data.opportunities || []).forEach(item => {
+
+oppHtml += `
+<div class="item">
+${item.headline}<br>
+Score: <b>${item.score}</b>
+</div>
+`;
+
+});
+
+document.getElementById('opportunities').innerHTML =
+oppHtml;
+
+let riskNewsHtml = '';
+
+(data.risks || []).forEach(item => {
+
+riskNewsHtml += `
+<div class="item">
+${item.headline}<br>
+Score: <b>${item.score}</b>
+</div>
+`;
+
+});
+
+document.getElementById('risks').innerHTML =
+riskNewsHtml;
+
+let newsHtml = '';
+
+(data.news || []).forEach(item => {
+
+newsHtml += `
+<div class="item">
+<b>${item.headline}</b><br>
+Sector: ${item.sector}<br>
+Source: ${item.source}
+</div>
+`;
+
+});
+
+document.getElementById('news').innerHTML =
+newsHtml;
+
+})
+.catch(error => {
+
+document.body.innerHTML =
+"<h2>Unable to load market intelligence.</h2>";
+
+console.error(error);
+
+});
+
+</script>
+
+</body>
+</html>
