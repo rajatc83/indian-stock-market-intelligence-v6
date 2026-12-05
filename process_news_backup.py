@@ -179,36 +179,85 @@ SECTOR_KEYWORDS = {
 }
 
 STOCK_KEYWORDS = {
+
+    # Banking
     "HDFC Bank": ["hdfc bank"],
     "ICICI Bank": ["icici bank"],
     "SBI": ["state bank of india", "sbi"],
+    "Kotak Bank": ["kotak bank"],
+    "Axis Bank": ["axis bank"],
+    "IndusInd Bank": ["indusind bank"],
 
+    # NBFC
+    "Bajaj Finance": ["bajaj finance"],
+    "Shriram Finance": ["shriram finance"],
+    "Cholamandalam": ["cholamandalam"],
+
+    # Insurance
+    "LIC": ["lic"],
+    "SBI Life": ["sbi life"],
+    "HDFC Life": ["hdfc life"],
+    "ICICI Prudential": ["icici prudential"],
+
+    # Railways
     "RVNL": ["rvnl"],
     "IRFC": ["irfc"],
     "RailTel": ["railtel"],
     "IRCTC": ["irctc"],
+    "Titagarh": ["titagarh"],
+    "Texmaco": ["texmaco"],
 
+    # Defence
     "BEL": ["bharat electronics", "bel"],
     "HAL": ["hindustan aeronautics", "hal"],
+    "BDL": ["bharat dynamics"],
+    "Data Patterns": ["data patterns"],
 
+    # Power
     "NTPC": ["ntpc"],
     "Power Grid": ["powergrid"],
-    "IREDA": ["ireda"],
+    "Adani Power": ["adani power"],
+    "Torrent Power": ["torrent power"],
 
+    # Renewables
+    "IREDA": ["ireda"],
+    "NTPC Green": ["ntpc green"],
+    "Adani Green": ["adani green"],
+
+    # Infrastructure
+    "Adani Ports": ["adani ports", "adani port"],
+    "NCC": ["ncc"],
+    "L&T": ["l&t", "larsen"],
+
+    # Telecom
+    "Bharti Airtel": ["airtel"],
+    "Vodafone Idea": ["vodafone", "idea"],
+    "Indus Towers": ["indus towers"],
+
+    # Auto
     "Tata Motors": ["tata motors"],
     "TVS Motor": ["tvs motor"],
+    "Maruti": ["maruti"],
+    "Mahindra": ["mahindra"],
 
+    # Pharma
+    "Sun Pharma": ["sun pharma"],
+    "Dr Reddy": ["dr reddy"],
+    "Zydus": ["zydus"],
+    "Apollo Hospitals": ["apollo"],
+
+    # Metal
     "Tata Steel": ["tata steel"],
     "JSW Steel": ["jsw steel"],
+    "Hindalco": ["hindalco"],
+    "Vedanta": ["vedanta"],
 
-    "Adani Ports": ["adani ports", "adani port"],
-
+    # IT
     "Infosys": ["infosys"],
     "TCS": ["tcs"],
     "Wipro": ["wipro"],
-
-    "Sun Pharma": ["sun pharma"],
-    "Dr Reddy": ["dr reddy"]
+    "HCL Tech": ["hcltech", "hcl tech"],
+    "Tech Mahindra": ["tech mahindra"]
 }
 
 POSITIVE_SCORES = {
@@ -227,9 +276,9 @@ POSITIVE_SCORES = {
     "wins": 5,
     "bags": 5,
     "strong": 3,
-    "gains": 3,
-    "rally": 3,
-    "surges": 3
+    "gains": 2,
+    "rally": 2,
+    "surges": 2
 }
 
 NEGATIVE_SCORES = {
