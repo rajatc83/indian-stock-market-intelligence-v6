@@ -1,13 +1,13 @@
 {
   "bullish": {
-    "Banking": 56,
-    "Railways": 56,
-    "Telecom": 49
+    "Banking": 66,
+    "Railways": 64,
+    "Telecom": 56
   },
   "risk": {
-    "Banking": 92,
+    "Banking": 98,
     "Defence": 40
   },
   "momentum": {},
-  "lastUpdated": "2026-12-05 11:22 UTC"
+  "lastUpdated": "2026-12-05 11:30 UTC"
 }
