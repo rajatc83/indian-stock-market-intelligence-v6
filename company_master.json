@@ -15,15 +15,21 @@
     "Bank of Baroda",
     "PNB",
     "Canara Bank",
-    "Union Bank"
+    "Union Bank",
+    "AU Small Finance Bank",
+    "Federal Bank",
+    "IDFC First Bank"
   ],
 
   "NBFC": [
     "Bajaj Finance",
+    "Bajaj Finserv",
     "Shriram Finance",
     "Cholamandalam",
     "Muthoot Finance",
-    "L&T Finance"
+    "L&T Finance",
+    "Manappuram",
+    "Mahindra Finance"
   ],
 
   "Insurance": [
@@ -31,7 +37,9 @@
     "SBI Life",
     "HDFC Life",
     "ICICI Prudential",
-    "Star Health"
+    "Star Health",
+    "New India Assurance",
+    "General Insurance"
   ],
 
   "Railways": [
@@ -41,7 +49,10 @@
     "IRCTC",
     "Titagarh",
     "Texmaco",
-    "Jupiter Wagons"
+    "Jupiter Wagons",
+    "BEML",
+    "RITES",
+    "Rail Vikas"
   ],
 
   "Defence": [
@@ -52,7 +63,10 @@
     "BDL",
     "Bharat Dynamics",
     "Data Patterns",
-    "Paras Defence"
+    "Paras Defence",
+    "Cochin Shipyard",
+    "Mazagon Dock",
+    "Garden Reach"
   ],
 
   "Power": [
@@ -60,7 +74,11 @@
     "Power Grid",
     "Adani Power",
     "Torrent Power",
-    "Tata Power"
+    "Tata Power",
+    "NHPC",
+    "NLC India",
+    "JSW Energy",
+    "CESC"
   ],
 
   "Renewables": [
@@ -68,23 +86,30 @@
     "NTPC Green",
     "Adani Green",
     "Waaree",
-    "Suzlon"
+    "Suzlon",
+    "Inox Wind",
+    "KPI Green"
   ],
 
   "Infrastructure": [
-    "L&T",
-    "NCC",
     "Adani Ports",
     "Adani Port",
+    "L&T",
+    "Larsen",
+    "NCC",
+    "IRB Infra",
     "GMR",
-    "IRB Infra"
+    "KEC",
+    "Kalpataru"
   ],
 
   "Telecom": [
     "Bharti Airtel",
     "Airtel",
     "Vodafone Idea",
-    "Indus Towers"
+    "Vi",
+    "Indus Towers",
+    "Tata Communications"
   ],
 
   "Auto": [
@@ -92,11 +117,15 @@
     "TVS Motor",
     "TVS",
     "Maruti",
-    "M&M",
     "Mahindra",
+    "M&M",
     "Bajaj Auto",
     "Eicher Motors",
-    "Ashok Leyland"
+    "Ashok Leyland",
+    "Hero MotoCorp",
+    "UNO Minda",
+    "Sona BLW",
+    "Sansera"
   ],
 
   "Pharma": [
@@ -106,7 +135,10 @@
     "Apollo Hospitals",
     "Cipla",
     "Lupin",
-    "Aurobindo"
+    "Aurobindo",
+    "Divis",
+    "Torrent Pharma",
+    "Max Healthcare"
   ],
 
   "Metal": [
@@ -115,7 +147,9 @@
     "Hindalco",
     "Vedanta",
     "SAIL",
-    "Jindal Steel"
+    "Jindal Steel",
+    "NALCO",
+    "NMDC"
   ],
 
   "Oil & Gas": [
@@ -123,7 +157,8 @@
     "BPCL",
     "IOC",
     "GAIL",
-    "Oil India"
+    "Oil India",
+    "Petronet LNG"
   ],
 
   "IT": [
@@ -134,14 +169,48 @@
     "Tech Mahindra",
     "Persistent",
     "LTIMindtree",
-    "Mphasis"
+    "Mphasis",
+    "Coforge",
+    "Oracle Financial"
   ],
 
   "PSU": [
     "Coal India",
     "BHEL",
-    "NHPC",
-    "NLC India",
-    "Container Corporation"
+    "Container Corporation",
+    "RITES",
+    "NBCC",
+    "Engineers India",
+    "HUDCO"
+  ],
+
+  "FMCG": [
+    "HUL",
+    "Hindustan Unilever",
+    "ITC",
+    "Nestle",
+    "Dabur",
+    "Godrej Consumer",
+    "Marico",
+    "Britannia",
+    "Tata Consumer"
+  ],
+
+  "Chemicals": [
+    "Pidilite",
+    "Deepak Nitrite",
+    "SRF",
+    "Aarti Industries",
+    "Fine Organics",
+    "Navin Fluorine"
+  ],
+
+  "Realty": [
+    "DLF",
+    "Godrej Properties",
+    "Oberoi Realty",
+    "Prestige",
+    "Phoenix Mills",
+    "Sobha"
   ]
 }
