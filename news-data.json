@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05 15:36 UTC",
+  "lastUpdated": "2026-12-05 15:41 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
   "topBullishSectors": [
     {
       "sector": "Banking",
-      "score": 364
+      "score": 402
     },
     {
       "sector": "Railways",
@@ -18,17 +18,17 @@
     },
     {
       "sector": "Auto",
-      "score": 56
+      "score": 63
     },
     {
       "sector": "Infrastructure",
-      "score": 56
+      "score": 63
     }
   ],
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 230
+      "score": 242
     },
     {
       "sector": "Defence",
@@ -36,13 +36,13 @@
     },
     {
       "sector": "NBFC",
-      "score": 9
+      "score": 18
     }
   ],
   "topSectorHealth": [
     {
       "sector": "Banking",
-      "score": 134
+      "score": 160
     },
     {
       "sector": "Railways",
@@ -53,18 +53,18 @@
       "score": 84
     },
     {
-      "sector": "Infrastructure",
-      "score": 56
+      "sector": "Auto",
+      "score": 63
     },
     {
-      "sector": "Auto",
-      "score": 56
+      "sector": "Infrastructure",
+      "score": 63
     }
   ],
   "topEmergingThemes": [
     {
       "sector": "Banking",
-      "score": 134
+      "score": 160
     },
     {
       "sector": "Railways",
@@ -75,12 +75,12 @@
       "score": 84
     },
     {
-      "sector": "Infrastructure",
-      "score": 56
+      "sector": "Auto",
+      "score": 63
     },
     {
-      "sector": "Auto",
-      "score": 56
+      "sector": "Infrastructure",
+      "score": 63
     }
   ],
   "topBullishStocks": [
