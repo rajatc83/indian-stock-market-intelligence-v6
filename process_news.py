@@ -39,15 +39,78 @@ URL = (
 )
 
 SECTOR_KEYWORDS = {
-    "Banking": ["bank", "hdfc", "icici", "sbi"],
-    "Defence": ["defence", "hal", "bel"],
-    "Power": ["power", "electricity", "ntpc", "powergrid"],
-    "Railways": ["railway", "railways", "rvnl", "irctc"],
-    "Auto": ["auto", "motors", "vehicle", "ev"],
-    "Telecom": ["telecom", "airtel", "jio", "5g"],
-    "Pharma": ["pharma", "healthcare", "hospital"],
-    "Metal": ["steel", "metal", "hindalco"],
-    "Oil & Gas": ["oil", "gas", "ongc", "bpcl"],
+
+    "Banking": [
+        "bank", "banking",
+        "hdfc", "icici",
+        "sbi", "kotak",
+        "indusind", "axis"
+    ],
+
+    "Defence": [
+        "defence", "defense",
+        "hal", "bel",
+        "bharat electronics",
+        "bharat dynamics",
+        "data patterns"
+    ],
+
+    "Power": [
+        "power", "electricity",
+        "ntpc",
+        "powergrid",
+        "adani power",
+        "torrent power"
+    ],
+
+    "Railways": [
+        "railway", "railways",
+        "rvnl", "irctc",
+        "railtel",
+        "titagarh",
+        "texmaco"
+    ],
+
+    "Auto": [
+        "auto", "automobile",
+        "motors",
+        "vehicle",
+        "ev"
+    ],
+
+    "Telecom": [
+        "telecom",
+        "airtel",
+        "jio",
+        "vodafone",
+        "5g",
+        "indus towers"
+    ],
+
+    "Pharma": [
+        "pharma",
+        "healthcare",
+        "hospital",
+        "zydus",
+        "dr reddy"
+    ],
+
+    "Metal": [
+        "steel",
+        "metal",
+        "hindalco",
+        "tata steel",
+        "jsw steel",
+        "vedanta"
+    ],
+
+    "Oil & Gas": [
+        "oil",
+        "gas",
+        "ongc",
+        "bpcl",
+        "ioc"
+    ]
 }
 
 POSITIVE_SCORES = {
@@ -61,8 +124,14 @@ POSITIVE_SCORES = {
     "approval": 7,
     "growth": 6,
     "upgrade": 6,
+    "agreement": 6,
+    "record": 5,
+    "wins": 5,
+    "bags": 5,
+    "strong": 3,
     "gains": 3,
-    "rally": 3
+    "rally": 3,
+    "surges": 3
 }
 
 NEGATIVE_SCORES = {
@@ -73,12 +142,16 @@ NEGATIVE_SCORES = {
     "investigation": 8,
     "downgrade": 7,
     "resigns": 7,
+    "slowdown": 6,
     "loss": 6,
+    "weakness": 5,
     "crash": 5,
     "decline": 4,
     "fall": 3,
-    "drop": 3
+    "drop": 3,
+    "protest": 3
 }
+
 
 def load_history():
     try:
@@ -91,9 +164,11 @@ def load_history():
             "lastUpdated": ""
         }
 
+
 def save_history(history):
     with open("sector-history.json", "w") as f:
         json.dump(history, f, indent=2)
+
 
 history = load_history()
 
@@ -122,23 +197,26 @@ for article in articles:
             sector = sec
             break
 
-    positive_score = 0
-    negative_score = 0
+    positive_score = sum(
+        score
+        for word, score in POSITIVE_SCORES.items()
+        if word in lower
+    )
 
-    for word, score in POSITIVE_SCORES.items():
-        if word in lower:
-            positive_score += score
-
-    for word, score in NEGATIVE_SCORES.items():
-        if word in lower:
-            negative_score += score
+    negative_score = sum(
+        score
+        for word, score in NEGATIVE_SCORES.items()
+        if word in lower
+    )
 
     if positive_score > 0:
 
-        history["bullish"][sector] = (
-            history["bullish"].get(sector, 0)
-            + positive_score
-        )
+        if sector != "General":
+
+            history["bullish"][sector] = (
+                history["bullish"].get(sector, 0)
+                + positive_score
+            )
 
         opportunities.append({
             "headline": title,
@@ -148,10 +226,12 @@ for article in articles:
 
     if negative_score > 0:
 
-        history["risk"][sector] = (
-            history["risk"].get(sector, 0)
-            + negative_score
-        )
+        if sector != "General":
+
+            history["risk"][sector] = (
+                history["risk"].get(sector, 0)
+                + negative_score
+            )
 
         risks.append({
             "headline": title,
@@ -173,33 +253,61 @@ history["lastUpdated"] = datetime.utcnow().strftime(
 
 save_history(history)
 
-top_bullish = sorted(
-    history["bullish"].items(),
-    key=lambda x: x[1],
-    reverse=True
-)[:5]
+top_bullish = [
+    {
+        "sector": k,
+        "score": v
+    }
+    for k, v in sorted(
+        history["bullish"].items(),
+        key=lambda x: x[1],
+        reverse=True
+    )
+][:5]
+]
 
-top_risk = sorted(
-    history["risk"].items(),
-    key=lambda x: x[1],
-    reverse=True
-)[:5]
+top_risk = [
+    {
+        "sector": k,
+        "score": v
+    }
+    for k, v in sorted(
+        history["risk"].items(),
+        key=lambda x: x[1],
+        reverse=True
+    )
+][:5]
+]
+
+top_emerging = top_bullish.copy()
 
 market_data = {
+
     "lastUpdated": history["lastUpdated"],
 
-    "topBullishSectors": top_bullish,
-    "topRiskSectors": top_risk,
-
     "bullishSector":
-        top_bullish[0][0]
+        top_bullish[0]["sector"]
         if top_bullish
         else "None",
 
     "riskSector":
-        top_risk[0][0]
+        top_risk[0]["sector"]
         if top_risk
         else "None",
+
+    "emergingTheme":
+        top_emerging[0]["sector"]
+        if top_emerging
+        else "None",
+
+    "topBullishSectors":
+        top_bullish,
+
+    "topRiskSectors":
+        top_risk,
+
+    "topEmergingThemes":
+        top_emerging,
 
     "opportunities":
         sorted(
@@ -230,4 +338,4 @@ with open(
         indent=2
     )
 
-print("Version 6 Engine Completed")
+print("Version 6.1 Intelligence Engine Completed")
