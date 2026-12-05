@@ -1,39 +1,58 @@
 {
-  "lastUpdated": "2026-12-05 05:43 UTC",
-  "topBullishSectors": [
-    [
-      "General",
-      222
-    ],
-    [
-      "Railways",
-      16
-    ],
-    [
-      "Telecom",
-      14
-    ],
-    [
-      "Banking",
-      6
-    ]
-  ],
-  "topRiskSectors": [
-    [
-      "Banking",
-      32
-    ],
-    [
-      "General",
-      26
-    ],
-    [
-      "Defence",
-      16
-    ]
-  ],
+  "lastUpdated": "2026-12-05 06:00 UTC",
   "bullishSector": "General",
   "riskSector": "Banking",
+  "emergingTheme": "General",
+  "topBullishSectors": [
+    {
+      "sector": "General",
+      "score": 222
+    },
+    {
+      "sector": "Railways",
+      "score": 24
+    },
+    {
+      "sector": "Telecom",
+      "score": 21
+    },
+    {
+      "sector": "Banking",
+      "score": 16
+    }
+  ],
+  "topRiskSectors": [
+    {
+      "sector": "Banking",
+      "score": 48
+    },
+    {
+      "sector": "General",
+      "score": 26
+    },
+    {
+      "sector": "Defence",
+      "score": 24
+    }
+  ],
+  "topEmergingThemes": [
+    {
+      "sector": "General",
+      "score": 222
+    },
+    {
+      "sector": "Railways",
+      "score": 24
+    },
+    {
+      "sector": "Telecom",
+      "score": 21
+    },
+    {
+      "sector": "Banking",
+      "score": 16
+    }
+  ],
   "opportunities": [
     {
       "headline": "Court orders AIA Engineering to recall products in Tega trade-secret dispute",
@@ -41,12 +60,12 @@
       "score": 10
     },
     {
-      "headline": "Puma ropes in Vaibhav Sooryavanshi as brand ambassador in multi-year deal",
+      "headline": "India\u2019s economy: Strong growth, rising inflation",
       "sector": "General",
       "score": 9
     },
     {
-      "headline": "Lakshmi Venu flags STPL deal as HC suggests mediation in family dispute",
+      "headline": "Puma ropes in Vaibhav Sooryavanshi as brand ambassador in multi-year deal",
       "sector": "General",
       "score": 9
     },
@@ -54,6 +73,11 @@
       "headline": "Railway Ministry spends 3/4th of capex BE in April-Oct",
       "sector": "Railways",
       "score": 8
+    },
+    {
+      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
+      "sector": "Banking",
+      "score": 7
     },
     {
       "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
@@ -77,11 +101,6 @@
     },
     {
       "headline": "PPF vs NSC: Can you invest \u20b910 lakh in both schemes? Check interest rates, investment limits and tax benefits",
-      "sector": "General",
-      "score": 7
-    },
-    {
-      "headline": "Warren Buffett's investment advice: What is the 90/10 rule, how does it work and why did he recommend it?",
       "sector": "General",
       "score": 7
     }
@@ -114,6 +133,16 @@
     }
   ],
   "news": [
+    {
+      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
+      "sector": "Banking",
+      "source": "Livemint"
+    },
+    {
+      "headline": "RBI MPC 50 bps rate hike impact on home loan EMIs: \u20b930 lakhs vs \u20b950 lakhs vs \u20b91 cr; calculation for borrowers here",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
       "sector": "General",
@@ -216,7 +245,7 @@
     },
     {
       "headline": "Stocks to focus today: Tech Mahindra, IEX, Dr Reddy\u2019s, IREDA, Refex Ind, NBCC, TVS Motor and others",
-      "sector": "General",
+      "sector": "Pharma",
       "source": "BusinessLine"
     },
     {
@@ -352,16 +381,6 @@
     {
       "headline": "Retail investment in G-Secs: More measures needed to popularise it",
       "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Railway Ministry spends 3/4th of capex BE in April-Oct",
-      "sector": "Railways",
       "source": "BusinessLine"
     }
   ]
