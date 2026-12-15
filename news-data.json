@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15 13:13 UTC",
+  "lastUpdated": "2026-12-15 18:59 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -95,34 +95,5 @@
   "topRiskStocks": [],
   "opportunities": [],
   "risks": [],
-  "news": [
-    {
-      "headline": "Stock Market LIVE: GIFT Nifty signals positive open; Asia markets mixed; Brent below $86",
-      "sector": "Defence",
-      "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-    },
-    {
-      "headline": "Stock Market LIVE: GIFT Nifty signals positive open; Asia markets mixed; Brent below $86",
-      "sector": "Defence",
-      "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-    },
-    {
-      "headline": "Stock Market LIVE: GIFT Nifty signals positive open; Asia markets mixed; Brent below $86",
-      "sector": "Defence",
-      "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-    },
-    {
-      "headline": "Stock Market LIVE: GIFT Nifty signals positive open; Asia markets mixed; Brent below $86",
-      "sector": "Defence",
-      "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
-    }
-  ]
+  "news": []
 }
