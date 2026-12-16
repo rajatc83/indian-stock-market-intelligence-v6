@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 00:49 UTC",
+  "lastUpdated": "2026-12-16 06:31 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -31,6 +31,10 @@
       "score": 278
     },
     {
+      "sector": "Infrastructure",
+      "score": 64
+    },
+    {
       "sector": "NBFC",
       "score": 45
     },
@@ -41,10 +45,6 @@
     {
       "sector": "Power",
       "score": 30
-    },
-    {
-      "sector": "Infrastructure",
-      "score": 10
     }
   ],
   "topSectorHealth": [
@@ -65,8 +65,8 @@
       "score": 84
     },
     {
-      "sector": "Infrastructure",
-      "score": 79
+      "sector": "IT",
+      "score": 49
     }
   ],
   "topEmergingThemes": [
@@ -87,211 +87,211 @@
       "score": 84
     },
     {
-      "sector": "Infrastructure",
-      "score": 79
+      "sector": "IT",
+      "score": 49
     }
   ],
   "topBullishStocks": [],
   "topRiskStocks": [],
-  "opportunities": [
+  "opportunities": [],
+  "risks": [
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 5,
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "score": 3,
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     }
   ],
-  "risks": [],
   "news": [
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     },
     {
-      "headline": "Farmers in Jammu flag procurement gaps despite record paddy purchases",
-      "sector": "General",
+      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-in-jammu-flag-procurement-gaps-despite-record-paddy-purchases/article71813019.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
     }
   ]
 }
