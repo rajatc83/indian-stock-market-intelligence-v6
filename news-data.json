@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 06:31 UTC",
+  "lastUpdated": "2026-12-16 12:33 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -94,204 +94,133 @@
   "topBullishStocks": [],
   "topRiskStocks": [],
   "opportunities": [],
-  "risks": [
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    },
-    {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
-    }
-  ],
+  "risks": [],
   "news": [
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     },
     {
-      "headline": "1 in 2 borrowers in Maharashtra fall behind on loan repayments: Report",
-      "sector": "Infrastructure",
+      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/1-in-2-borrowers-in-maharashtra-fall-behind-on-loan-repayments-report-126121400630_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html"
     }
   ]
 }
