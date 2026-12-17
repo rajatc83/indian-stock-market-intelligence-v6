@@ -5,7 +5,7 @@
     "Telecom": 84,
     "Auto": 108,
     "Infrastructure": 89,
-    "IT": 49,
+    "IT": 67,
     "Power": 24,
     "Renewables": 24,
     "Defence": 36
@@ -18,5 +18,5 @@
     "Infrastructure": 64
   },
   "momentum": {},
-  "lastUpdated": "2026-12-16 18:26 UTC"
+  "lastUpdated": "2026-12-17 00:25 UTC"
 }
