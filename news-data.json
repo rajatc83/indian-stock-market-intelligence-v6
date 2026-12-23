@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23 12:33 UTC",
+  "lastUpdated": "2026-12-23 18:30 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -93,134 +93,37 @@
   ],
   "topBullishStocks": [],
   "topRiskStocks": [],
-  "opportunities": [],
+  "opportunities": [
+    {
+      "headline": "Trade deals give India access to markets it has long wanted\u2014making the most of them is a job for policy at home",
+      "sector": "Insurance",
+      "stock": null,
+      "score": 9,
+      "url": "https://www.livemint.com/opinion/online-views/trade-deals-open-the-door-but-india-still-has-to-walk-through-it-11797860204158.html"
+    },
+    {
+      "headline": "Trade deals give India access to markets it has long wanted\u2014making the most of them is a job for policy at home",
+      "sector": "Insurance",
+      "stock": null,
+      "score": 9,
+      "url": "https://www.livemint.com/opinion/online-views/trade-deals-open-the-door-but-india-still-has-to-walk-through-it-11797860204158.html"
+    }
+  ],
   "risks": [],
   "news": [
     {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
+      "headline": "Trade deals give India access to markets it has long wanted\u2014making the most of them is a job for policy at home",
+      "sector": "Insurance",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/opinion/online-views/trade-deals-open-the-door-but-india-still-has-to-walk-through-it-11797860204158.html"
     },
     {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
+      "headline": "Trade deals give India access to markets it has long wanted\u2014making the most of them is a job for policy at home",
+      "sector": "Insurance",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "sector": "General",
-      "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/opinion/online-views/trade-deals-open-the-door-but-india-still-has-to-walk-through-it-11797860204158.html"
     }
   ]
 }
