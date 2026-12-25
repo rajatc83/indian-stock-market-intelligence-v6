@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24 18:25 UTC",
+  "lastUpdated": "2026-12-25 00:28 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -31,6 +31,10 @@
       "score": 278
     },
     {
+      "sector": "Power",
+      "score": 138
+    },
+    {
       "sector": "Infrastructure",
       "score": 64
     },
@@ -41,10 +45,6 @@
     {
       "sector": "Defence",
       "score": 40
-    },
-    {
-      "sector": "Power",
-      "score": 30
     }
   ],
   "topSectorHealth": [
@@ -93,205 +93,205 @@
   ],
   "topBullishStocks": [],
   "topRiskStocks": [],
-  "opportunities": [
+  "opportunities": [],
+  "risks": [
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
-      "score": 2,
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "score": 6,
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     }
   ],
-  "risks": [],
   "news": [
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     },
     {
-      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
-      "sector": "General",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "stock": null,
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html"
+      "url": "https://www.business-standard.com/industry/news/india-targets-24x7-affordable-power-but-7-trn-discoms-losses-pose-hurdle-126122300271_1.html"
     }
   ]
 }
