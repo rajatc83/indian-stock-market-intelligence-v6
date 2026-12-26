@@ -16,8 +16,9 @@
     "Defence": 40,
     "NBFC": 45,
     "Power": 138,
-    "Infrastructure": 64
+    "Infrastructure": 64,
+    "Metal": 90
   },
   "momentum": {},
-  "lastUpdated": "2026-12-26 06:27 UTC"
+  "lastUpdated": "2026-12-26 12:24 UTC"
 }

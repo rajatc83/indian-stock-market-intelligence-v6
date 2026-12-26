@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26 06:27 UTC",
+  "lastUpdated": "2026-12-26 12:24 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -35,16 +35,16 @@
       "score": 138
     },
     {
+      "sector": "Metal",
+      "score": 90
+    },
+    {
       "sector": "Infrastructure",
       "score": 64
     },
     {
       "sector": "NBFC",
       "score": 45
-    },
-    {
-      "sector": "Defence",
-      "score": 40
     }
   ],
   "topSectorHealth": [
@@ -94,63 +94,204 @@
   "topBullishStocks": [],
   "topRiskStocks": [],
   "opportunities": [],
-  "risks": [],
+  "risks": [
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "score": 5,
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    }
+  ],
   "news": [
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     },
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     },
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     },
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     },
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     },
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     },
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     },
     {
-      "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
-      "sector": "Infrastructure",
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
       "stock": null,
       "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+    },
+    {
+      "headline": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "sector": "Metal",
+      "stock": null,
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
     }
   ]
 }
