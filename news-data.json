@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27 12:23 UTC",
+  "lastUpdated": "2026-12-27 18:20 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -7,6 +7,10 @@
     {
       "sector": "Banking",
       "score": 516
+    },
+    {
+      "sector": "Renewables",
+      "score": 150
     },
     {
       "sector": "Auto",
@@ -19,10 +23,6 @@
     {
       "sector": "Infrastructure",
       "score": 89
-    },
-    {
-      "sector": "Telecom",
-      "score": 84
     }
   ],
   "topRiskSectors": [
@@ -53,6 +53,10 @@
       "score": 238
     },
     {
+      "sector": "Renewables",
+      "score": 150
+    },
+    {
       "sector": "Auto",
       "score": 108
     },
@@ -63,10 +67,6 @@
     {
       "sector": "Telecom",
       "score": 84
-    },
-    {
-      "sector": "IT",
-      "score": 67
     }
   ],
   "topEmergingThemes": [
@@ -75,6 +75,10 @@
       "score": 238
     },
     {
+      "sector": "Renewables",
+      "score": 150
+    },
+    {
       "sector": "Auto",
       "score": 108
     },
@@ -85,142 +89,209 @@
     {
       "sector": "Telecom",
       "score": 84
-    },
-    {
-      "sector": "IT",
-      "score": 67
     }
   ],
   "topBullishStocks": [],
   "topRiskStocks": [],
-  "opportunities": [],
+  "opportunities": [
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "stock": null,
+      "score": 7,
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
+    }
+  ],
   "risks": [],
   "news": [
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     },
     {
-      "headline": "Centre floats consulation paper on \u201cOnline Safety\u201d",
-      "sector": "General",
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
       "stock": null,
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece"
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html"
     }
   ]
 }
