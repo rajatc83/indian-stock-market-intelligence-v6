@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-27 18:20 UTC",
+  "lastUpdated": "2026-12-28 00:26 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
-  "emergingTheme": "Banking",
+  "emergingTheme": "Renewables",
   "topBullishSectors": [
     {
       "sector": "Banking",
@@ -10,7 +10,7 @@
     },
     {
       "sector": "Renewables",
-      "score": 150
+      "score": 276
     },
     {
       "sector": "Auto",
@@ -49,12 +49,12 @@
   ],
   "topSectorHealth": [
     {
-      "sector": "Banking",
-      "score": 238
+      "sector": "Renewables",
+      "score": 276
     },
     {
-      "sector": "Renewables",
-      "score": 150
+      "sector": "Banking",
+      "score": 238
     },
     {
       "sector": "Auto",
@@ -71,12 +71,12 @@
   ],
   "topEmergingThemes": [
     {
-      "sector": "Banking",
-      "score": 238
+      "sector": "Renewables",
+      "score": 276
     },
     {
-      "sector": "Renewables",
-      "score": 150
+      "sector": "Banking",
+      "score": 238
     },
     {
       "sector": "Auto",
