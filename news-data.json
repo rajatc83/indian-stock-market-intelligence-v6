@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28 06:49 UTC",
+  "lastUpdated": "2026-12-28 12:36 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Renewables",
@@ -13,16 +13,16 @@
       "score": 276
     },
     {
+      "sector": "Infrastructure",
+      "score": 125
+    },
+    {
       "sector": "Auto",
       "score": 108
     },
     {
       "sector": "Railways",
       "score": 96
-    },
-    {
-      "sector": "Infrastructure",
-      "score": 89
     }
   ],
   "topRiskSectors": [
@@ -31,16 +31,16 @@
       "score": 278
     },
     {
+      "sector": "Infrastructure",
+      "score": 172
+    },
+    {
       "sector": "Power",
       "score": 138
     },
     {
       "sector": "Metal",
       "score": 90
-    },
-    {
-      "sector": "Infrastructure",
-      "score": 64
     },
     {
       "sector": "NBFC",
@@ -95,203 +95,274 @@
   "topRiskStocks": [],
   "opportunities": [
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "score": 6,
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "score": 2,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     }
   ],
-  "risks": [],
+  "risks": [
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "stock": null,
+      "score": 6,
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    }
+  ],
   "news": [
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     },
     {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
     }
   ]
 }
