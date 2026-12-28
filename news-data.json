@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28 12:36 UTC",
+  "lastUpdated": "2026-12-28 18:30 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Renewables",
@@ -93,276 +93,134 @@
   ],
   "topBullishStocks": [],
   "topRiskStocks": [],
-  "opportunities": [
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 2,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    }
-  ],
-  "risks": [
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "stock": null,
-      "score": 6,
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
-    }
-  ],
+  "opportunities": [],
+  "risks": [],
   "news": [
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     },
     {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
+      "headline": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes \u20b9464 cr rent for 31 months",
+      "sector": "IT",
       "stock": null,
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/wework-leases-314-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-464-cr-rent-for-31-months/article71858391.ece"
     }
   ]
 }
