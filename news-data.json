@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 06:42 UTC",
+  "lastUpdated": "2026-12-30 12:30 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Renewables",
@@ -94,204 +94,133 @@
   "topBullishStocks": [],
   "topRiskStocks": [],
   "opportunities": [],
-  "risks": [
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    },
-    {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
-      "stock": null,
-      "score": 3,
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
-    }
-  ],
+  "risks": [],
   "news": [
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     },
     {
-      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
-      "sector": "Banking",
+      "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "sector": "General",
       "stock": null,
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html"
     }
   ]
 }
