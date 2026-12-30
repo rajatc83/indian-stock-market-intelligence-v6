@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 00:26 UTC",
+  "lastUpdated": "2026-12-30 06:42 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Renewables",
@@ -28,7 +28,7 @@
   "topRiskSectors": [
     {
       "sector": "Banking",
-      "score": 278
+      "score": 332
     },
     {
       "sector": "Infrastructure",
@@ -54,7 +54,7 @@
     },
     {
       "sector": "Banking",
-      "score": 238
+      "score": 184
     },
     {
       "sector": "Auto",
@@ -76,7 +76,7 @@
     },
     {
       "sector": "Banking",
-      "score": 238
+      "score": 184
     },
     {
       "sector": "Auto",
@@ -94,6 +94,204 @@
   "topBullishStocks": [],
   "topRiskStocks": [],
   "opportunities": [],
-  "risks": [],
-  "news": []
+  "risks": [
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    }
+  ],
+  "news": [
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "headline": "Bank of India shares fall 5% after cyber incident; bank flags data breach",
+      "sector": "Banking",
+      "stock": null,
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    }
+  ]
 }
