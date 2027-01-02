@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01 18:23 UTC",
+  "lastUpdated": "2027-01-02 00:25 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Renewables",
@@ -43,8 +43,8 @@
       "score": 90
     },
     {
-      "sector": "NBFC",
-      "score": 45
+      "sector": "Defence",
+      "score": 52
     }
   ],
   "topSectorHealth": [
@@ -93,15 +93,94 @@
   ],
   "topBullishStocks": [],
   "topRiskStocks": [],
-  "opportunities": [],
-  "risks": [],
+  "opportunities": [
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 2,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 2,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 2,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 2,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    }
+  ],
+  "risks": [
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "score": 3,
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    }
+  ],
   "news": [
     {
-      "headline": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
-      "sector": "NBFC",
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
       "stock": null,
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece"
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+    },
+    {
+      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+      "sector": "Defence",
+      "stock": null,
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
     }
   ]
 }

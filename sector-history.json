@@ -8,17 +8,17 @@
     "IT": 67,
     "Power": 24,
     "Renewables": 276,
-    "Defence": 36,
+    "Defence": 44,
     "Insurance": 18
   },
   "risk": {
     "Banking": 332,
-    "Defence": 40,
+    "Defence": 52,
     "NBFC": 45,
     "Power": 138,
     "Infrastructure": 172,
     "Metal": 90
   },
   "momentum": {},
-  "lastUpdated": "2027-01-01 18:23 UTC"
+  "lastUpdated": "2027-01-02 00:25 UTC"
 }
